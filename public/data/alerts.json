@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-11-30T01:08:02.092Z",
+  "fetched": "2026-11-30T10:19:02.659Z",
   "items": [
     {
       "source": "important",
@@ -16,6 +16,22 @@
       "date": "2026-10-19T06:00:00.000Z",
       "titleEn": "[Security Alert] Unauthorized Access to the Matsumoto Anshin Net Email System",
       "titleFr": "[Avertissement] Concernant un accès non autorisé au système de messagerie « Matsumoto Anshin Net »"
+    },
+    {
+      "source": "news",
+      "title": "松本市議会ペーパーレス会議システム使用に関する契約に係る公募型プロポーザルを実施します",
+      "link": "https://www.city.matsumoto.nagano.jp/site/gikai/219054.html",
+      "date": "2026-11-30T07:00:00.000Z",
+      "titleEn": "The Matsumoto City Council will conduct an open call for proposals regarding a contract for the use of a paperless meeting system.",
+      "titleFr": "Le conseil municipal de Matsumoto lance un appel d'offres ouvert concernant le contrat relatif à l'utilisation d'un système de réunion sans papier."
+    },
+    {
+      "source": "news",
+      "title": "松本市役所新庁舎建設に関する市民説明会を開催します",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/246/219016.html",
+      "date": "2026-11-29T15:00:00.000Z",
+      "titleEn": "We will hold a public information session regarding the construction of the new Matsumoto City Hall building",
+      "titleFr": "Une réunion d'information à l'intention des citoyens sera organisée au sujet de la construction du nouveau bâtiment de la mairie de Matsumoto"
     },
     {
       "source": "news",
@@ -99,14 +115,6 @@
     },
     {
       "source": "news",
-      "title": "12月市民相談窓口のご案内",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/17/3216.html",
-      "date": "2026-11-25T15:00:00.000Z",
-      "titleEn": "Information on the December Citizen Consultation Desk",
-      "titleFr": "Informations sur le guichet d'aide aux citoyens du mois de décembre"
-    },
-    {
-      "source": "news",
       "title": "松本市役所新庁舎建設に関する市民説明会を開催します",
       "link": "https://www.city.matsumoto.nagano.jp/koho/218343.html",
       "date": "2026-11-25T15:00:00.000Z",
@@ -128,14 +136,6 @@
       "date": "2026-11-25T15:00:00.000Z",
       "titleEn": "We will be holding a “Free Year-End Problem Consultation Session” led by a judicial scrivener.",
       "titleFr": "Nous organisons une « séance de consultation gratuite sur les problèmes de fin d'année » animée par un notaire"
-    },
-    {
-      "source": "news",
-      "title": "第8回具だくさんみそ汁コンテスト　レシピ募集中",
-      "link": "https://www.city.matsumoto.nagano.jp/koho/216560.html",
-      "date": "2026-11-25T15:00:00.000Z",
-      "titleEn": "8th Annual Hearty Miso Soup Contest: Now Accepting Recipes",
-      "titleFr": "8e concours de soupes miso bien garnies : appel à recettes"
     },
     {
       "source": "anshin",
