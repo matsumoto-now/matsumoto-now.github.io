@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-11-30T10:19:02.659Z",
+  "fetched": "2026-11-30T23:32:48.509Z",
   "items": [
     {
       "source": "important",
@@ -16,6 +16,30 @@
       "date": "2026-10-19T06:00:00.000Z",
       "titleEn": "[Security Alert] Unauthorized Access to the Matsumoto Anshin Net Email System",
       "titleFr": "[Avertissement] Concernant un accès non autorisé au système de messagerie « Matsumoto Anshin Net »"
+    },
+    {
+      "source": "news",
+      "title": "第4回 NEXT MATSUMOTO GATE 聴講募集",
+      "link": "https://www.city.matsumoto.nagano.jp/koho/219373.html",
+      "date": "2026-11-30T15:00:00.000Z",
+      "titleEn": "Call for Audience Members for the 4th NEXT MATSUMOTO GATE",
+      "titleFr": "Appel à inscriptions pour la 4e édition de NEXT MATSUMOTO GATE"
+    },
+    {
+      "source": "news",
+      "title": "「冬の外来植物駆除講座」を開催します",
+      "link": "https://www.city.matsumoto.nagano.jp/koho/zero-carbon/219185.html",
+      "date": "2026-11-30T15:00:00.000Z",
+      "titleEn": "We will be holding a “Winter Workshop on Eradicating Invasive Plants”",
+      "titleFr": "Nous organisons un « atelier sur la lutte contre les plantes exotiques en hiver »"
+    },
+    {
+      "source": "news",
+      "title": "市民課受付予約と混雑状況のご案内",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/50/2943.html",
+      "date": "2026-11-30T15:00:00.000Z",
+      "titleEn": "Information on Appointments and Crowd Levels at the Civic Affairs Division Reception Desk",
+      "titleFr": "Informations sur les rendez-vous à l'accueil du service des affaires civiles et sur l'affluence"
     },
     {
       "source": "news",
@@ -112,30 +136,6 @@
       "date": "2026-11-25T15:00:00.000Z",
       "titleEn": "We are conducting a survey on cashless payments for the “Gurutto Matsumoto Bus.”",
       "titleFr": "Nous menons une enquête sur les paiements sans espèces pour le « Gurutto Matsumoto Bus »"
-    },
-    {
-      "source": "news",
-      "title": "松本市役所新庁舎建設に関する市民説明会を開催します",
-      "link": "https://www.city.matsumoto.nagano.jp/koho/218343.html",
-      "date": "2026-11-25T15:00:00.000Z",
-      "titleEn": "We will hold a public information session regarding the construction of the new Matsumoto City Hall building",
-      "titleFr": "Une réunion d'information à l'intention des citoyens sera organisée au sujet de la construction du nouveau bâtiment de la mairie de Matsumoto"
-    },
-    {
-      "source": "news",
-      "title": "コンビニ交付サービス休止のお知らせ",
-      "link": "https://www.city.matsumoto.nagano.jp/koho/217458.html",
-      "date": "2026-11-25T15:00:00.000Z",
-      "titleEn": "Notice of Suspension of the Convenience Store Issuance Service",
-      "titleFr": "Avis de suspension du service de délivrance dans les supérettes"
-    },
-    {
-      "source": "news",
-      "title": "司法書士による「年末困りごと無料相談会」を開催します",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/17/123482.html",
-      "date": "2026-11-25T15:00:00.000Z",
-      "titleEn": "We will be holding a “Free Year-End Problem Consultation Session” led by a judicial scrivener.",
-      "titleFr": "Nous organisons une « séance de consultation gratuite sur les problèmes de fin d'année » animée par un notaire"
     },
     {
       "source": "anshin",
