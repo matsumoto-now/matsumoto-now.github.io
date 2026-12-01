@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-11-30T23:32:48.509Z",
+  "fetched": "2026-12-01T14:41:23.874Z",
   "items": [
     {
       "source": "important",
@@ -16,6 +16,46 @@
       "date": "2026-10-19T06:00:00.000Z",
       "titleEn": "[Security Alert] Unauthorized Access to the Matsumoto Anshin Net Email System",
       "titleFr": "[Avertissement] Concernant un accès non autorisé au système de messagerie « Matsumoto Anshin Net »"
+    },
+    {
+      "source": "news",
+      "title": "旧幸町保育園解体工事に伴うガス漏れについて（お詫び）",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/217/220572.html",
+      "date": "2026-12-01T08:30:00.000Z",
+      "titleEn": "Regarding a Gas Leak Associated with the Demolition of the Former Saiwaicho Daycare Center (Apology)",
+      "titleFr": "Fuite de gaz liée aux travaux de démolition de l'ancienne crèche de Saiwaicho (excuses)"
+    },
+    {
+      "source": "news",
+      "title": "松本市消費生活センターからの注意喚起情報",
+      "link": "https://www.city.matsumoto.nagano.jp/site/benricho/84971.html",
+      "date": "2026-12-01T06:00:00.000Z",
+      "titleEn": "Consumer Advisory from the Matsumoto City Consumer Affairs Center",
+      "titleFr": "Avis d'alerte émis par le Centre de protection des consommateurs de Matsumoto"
+    },
+    {
+      "source": "news",
+      "title": "【追加募集】令和8年度松本市会計年度任用職員を募集します",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/4/198161.html",
+      "date": "2026-12-01T03:00:00.000Z",
+      "titleEn": "[Additional Recruitment] We are recruiting staff for fiscal year Reiwa 8 in Matsumoto City",
+      "titleFr": "[Recrutement supplémentaire] Recrutement d'agents contractuels pour l'exercice budgétaire de l'année Reiwa 8 de la ville de Matsumoto"
+    },
+    {
+      "source": "news",
+      "title": "「Green Destinations TOP100 Stories 2026」に選出",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/76/219434.html",
+      "date": "2026-11-30T15:00:00.000Z",
+      "titleEn": "Selected for the “Green Destinations TOP100 Stories 2026”",
+      "titleFr": "Sélectionné dans le « Green Destinations TOP100 Stories 2026 »"
+    },
+    {
+      "source": "news",
+      "title": "【サービス終了のお知らせ】シェアサイクルにｅ-ＢＩＫＥ（ＫＵＲＯＡＤ）登場",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/221/169774.html",
+      "date": "2026-11-30T15:00:00.000Z",
+      "titleEn": "[Notice of Service Termination] e-BIKE (KUROA) Now Available in the Bike-Sharing Program",
+      "titleFr": "[Avis de fin de service] Lancement des vélos électriques (Kuroad) dans le service de vélos en libre-service"
     },
     {
       "source": "news",
@@ -96,46 +136,6 @@
       "date": "2026-11-25T23:00:00.000Z",
       "titleEn": "Matsumoto Public Relations (December Issue)",
       "titleFr": "Matsumoto Information (numéro de décembre)"
-    },
-    {
-      "source": "news",
-      "title": "R8信大連携サイエンスカレッジ　を開催します",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/95/137609.html",
-      "date": "2026-11-25T15:00:00.000Z",
-      "titleEn": "We will be holding the R8 Shinshu University Collaborative Science College",
-      "titleFr": "Organisation du « R8 Science College », en collaboration avec l'Université de Shinshu"
-    },
-    {
-      "source": "news",
-      "title": "第10期松本市介護サービス相談員募集",
-      "link": "https://www.city.matsumoto.nagano.jp/koho/218395.html",
-      "date": "2026-11-25T15:00:00.000Z",
-      "titleEn": "Recruitment for the 10th Term of Matsumoto City Long-Term Care Service Counselors",
-      "titleFr": "Recrutement de conseillers en services d'aide à la personne pour la 10e période à Matsumoto"
-    },
-    {
-      "source": "news",
-      "title": "東アジア文化都市2026松本　閉幕イベントを開催します",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/217/218997.html",
-      "date": "2026-11-25T15:00:00.000Z",
-      "titleEn": "\"East Asia Culture City 2026 Matsumoto\" Closing Event to Be Held",
-      "titleFr": "« Matsumoto, Ville de la culture d'Asie de l'Est 2026 » : organisation d'un événement de clôture"
-    },
-    {
-      "source": "news",
-      "title": "松本城プロジェクションマッピングの点灯式に参加しませんか",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/76/218880.html",
-      "date": "2026-11-25T15:00:00.000Z",
-      "titleEn": "Why not join us for the lighting ceremony for the Matsumoto Castle projection mapping?",
-      "titleFr": "Pourquoi ne pas participer à la cérémonie d'illumination du mapping vidéo du château de Matsumoto ?"
-    },
-    {
-      "source": "news",
-      "title": "「ぐるっとまつもとバス」キャッシュレス決済に関するアンケート調査を行います",
-      "link": "https://www.city.matsumoto.nagano.jp/koho/216849.html",
-      "date": "2026-11-25T15:00:00.000Z",
-      "titleEn": "We are conducting a survey on cashless payments for the “Gurutto Matsumoto Bus.”",
-      "titleFr": "Nous menons une enquête sur les paiements sans espèces pour le « Gurutto Matsumoto Bus »"
     },
     {
       "source": "anshin",
