@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-01T14:41:23.874Z",
+  "fetched": "2026-12-02T12:54:14.144Z",
   "items": [
     {
       "source": "important",
@@ -16,6 +16,22 @@
       "date": "2026-10-19T06:00:00.000Z",
       "titleEn": "[Security Alert] Unauthorized Access to the Matsumoto Anshin Net Email System",
       "titleFr": "[Avertissement] Concernant un accès non autorisé au système de messagerie « Matsumoto Anshin Net »"
+    },
+    {
+      "source": "news",
+      "title": "市長記者会見　令和8年（2026）12月2日",
+      "link": "https://www.city.matsumoto.nagano.jp/site/yokosomayorsoffice/220656.html",
+      "date": "2026-12-02T06:00:00.000Z",
+      "titleEn": "Mayor's Press Conference, December 2, Reiwa 8 (2026)",
+      "titleFr": "Conférence de presse du maire, le 2 décembre de l'année Reiwa 8 (2026)"
+    },
+    {
+      "source": "news",
+      "title": "【認定申請〆切間近】松本市奨学金返還支援事業補助金",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/244/220595.html",
+      "date": "2026-12-01T15:00:00.000Z",
+      "titleEn": "[Application Deadline Approaching] Matsumoto City Scholarship Repayment Assistance Program Grant",
+      "titleFr": "[Date limite de dépôt des demandes d'agrément approchant] Subvention au titre du programme d'aide au remboursement des bourses d'études de la ville de Matsumoto"
     },
     {
       "source": "news",
@@ -83,6 +99,30 @@
     },
     {
       "source": "news",
+      "title": "令和8年度市立特別支援学校の設置に向けた説明会を開催します",
+      "link": "https://www.city.matsumoto.nagano.jp/site/kyoiku/218527.html",
+      "date": "2026-11-30T15:00:00.000Z",
+      "titleEn": "We will hold an information session regarding the establishment of a municipal special education school for the Reiwa 8 fiscal year.",
+      "titleFr": "Nous organisons une réunion d'information en vue de la création d'une école municipale spécialisée au cours de l'année Reiwa 8."
+    },
+    {
+      "source": "news",
+      "title": "史跡弘法山古墳の国史跡50周年記念シンポジウムを開催します",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/134/215223.html",
+      "date": "2026-11-30T15:00:00.000Z",
+      "titleEn": "We will hold a symposium commemorating the 50th anniversary of the designation of the Kobo-zan Kofun as a National Historic Site",
+      "titleFr": "Nous organisons un colloque à l'occasion du 50e anniversaire de la classification du tumulus de Kobo-zan en site historique national"
+    },
+    {
+      "source": "news",
+      "title": "史跡弘法山古墳の学術的な発掘調査報告書を刊行しました！",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/134/211039.html",
+      "date": "2026-11-30T15:00:00.000Z",
+      "titleEn": "We have published the academic excavation report on the Kobo-zan Kofun Historic Site!",
+      "titleFr": "Nous avons publié le rapport des fouilles archéologiques menées sur le site historique du tumulus de Kōbōzan !"
+    },
+    {
+      "source": "news",
       "title": "松本市議会ペーパーレス会議システム使用に関する契約に係る公募型プロポーザルを実施します",
       "link": "https://www.city.matsumoto.nagano.jp/site/gikai/219054.html",
       "date": "2026-11-30T07:00:00.000Z",
@@ -96,46 +136,6 @@
       "date": "2026-11-29T15:00:00.000Z",
       "titleEn": "We will hold a public information session regarding the construction of the new Matsumoto City Hall building",
       "titleFr": "Une réunion d'information à l'intention des citoyens sera organisée au sujet de la construction du nouveau bâtiment de la mairie de Matsumoto"
-    },
-    {
-      "source": "news",
-      "title": "新庁舎建設事業の発注に係る公募書類の全体案等を公表します。",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/246/219668.html",
-      "date": "2026-11-27T09:00:00.000Z",
-      "titleEn": "We are releasing the draft of the public solicitation documents and other related materials pertaining to the contracting for the new city hall construction project.",
-      "titleFr": "Nous publions le projet global des documents d'appel d'offres relatifs au projet de construction du nouveau bâtiment administratif."
-    },
-    {
-      "source": "news",
-      "title": "令和9年4月保育施設入園申込の受付・必要書類",
-      "link": "https://www.city.matsumoto.nagano.jp/site/kosodate/91265.html",
-      "date": "2026-11-27T08:15:00.000Z",
-      "titleEn": "Reiwa 9 April: Application Acceptance and Required Documents for Childcare Facilities",
-      "titleFr": "Réception des demandes d'inscription dans les structures d'accueil pour enfants en avril de l'année Reiwa 9 et documents requis"
-    },
-    {
-      "source": "news",
-      "title": "松本シネマ認定",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/76/77978.html",
-      "date": "2026-11-27T00:00:00.000Z",
-      "titleEn": "Matsumoto Cinema Certified",
-      "titleFr": "Certifié par Matsumoto Cinema"
-    },
-    {
-      "source": "news",
-      "title": "信州松本トライデンツ　2026年ラストゲーム　観戦無料ご招待！！",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/149/99736.html",
-      "date": "2026-11-26T15:00:00.000Z",
-      "titleEn": "Shinshu Matsumoto Tridents: Free Invitation to the 2026 Season Finale!!",
-      "titleFr": "Invitation gratuite pour assister au dernier match des Shinshu Matsumoto Tridents de 2026 !!"
-    },
-    {
-      "source": "news",
-      "title": "広報まつもと（12月号）",
-      "link": "https://www.city.matsumoto.nagano.jp/site/kouhoumatsumoto/",
-      "date": "2026-11-25T23:00:00.000Z",
-      "titleEn": "Matsumoto Public Relations (December Issue)",
-      "titleFr": "Matsumoto Information (numéro de décembre)"
     },
     {
       "source": "anshin",
