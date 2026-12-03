@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-02T12:54:14.144Z",
+  "fetched": "2026-12-03T15:39:22.160Z",
   "items": [
     {
       "source": "important",
@@ -16,6 +16,14 @@
       "date": "2026-10-19T06:00:00.000Z",
       "titleEn": "[Security Alert] Unauthorized Access to the Matsumoto Anshin Net Email System",
       "titleFr": "[Avertissement] Concernant un accès non autorisé au système de messagerie « Matsumoto Anshin Net »"
+    },
+    {
+      "source": "news",
+      "title": "1月市民相談窓口のご案内",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/17/95121.html",
+      "date": "2026-12-03T08:00:00.000Z",
+      "titleEn": "Information on the January Citizen Consultation Desk",
+      "titleFr": "Informations sur le guichet d'aide aux citoyens du mois de janvier"
     },
     {
       "source": "news",
@@ -59,6 +67,14 @@
     },
     {
       "source": "news",
+      "title": "「冬の外来植物駆除講座」を開催します",
+      "link": "https://www.city.matsumoto.nagano.jp/koho/zero-carbon/219185.html",
+      "date": "2026-11-30T15:00:00.000Z",
+      "titleEn": "We will be holding a “Winter Workshop on Eradicating Invasive Plants”",
+      "titleFr": "Nous organisons un « atelier sur la lutte contre les plantes exotiques en hiver »"
+    },
+    {
+      "source": "news",
       "title": "「Green Destinations TOP100 Stories 2026」に選出",
       "link": "https://www.city.matsumoto.nagano.jp/soshiki/76/219434.html",
       "date": "2026-11-30T15:00:00.000Z",
@@ -80,14 +96,6 @@
       "date": "2026-11-30T15:00:00.000Z",
       "titleEn": "Call for Audience Members for the 4th NEXT MATSUMOTO GATE",
       "titleFr": "Appel à inscriptions pour la 4e édition de NEXT MATSUMOTO GATE"
-    },
-    {
-      "source": "news",
-      "title": "「冬の外来植物駆除講座」を開催します",
-      "link": "https://www.city.matsumoto.nagano.jp/koho/zero-carbon/219185.html",
-      "date": "2026-11-30T15:00:00.000Z",
-      "titleEn": "We will be holding a “Winter Workshop on Eradicating Invasive Plants”",
-      "titleFr": "Nous organisons un « atelier sur la lutte contre les plantes exotiques en hiver »"
     },
     {
       "source": "news",
@@ -128,14 +136,6 @@
       "date": "2026-11-30T07:00:00.000Z",
       "titleEn": "The Matsumoto City Council will conduct an open call for proposals regarding a contract for the use of a paperless meeting system.",
       "titleFr": "Le conseil municipal de Matsumoto lance un appel d'offres ouvert concernant le contrat relatif à l'utilisation d'un système de réunion sans papier."
-    },
-    {
-      "source": "news",
-      "title": "松本市役所新庁舎建設に関する市民説明会を開催します",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/246/219016.html",
-      "date": "2026-11-29T15:00:00.000Z",
-      "titleEn": "We will hold a public information session regarding the construction of the new Matsumoto City Hall building",
-      "titleFr": "Une réunion d'information à l'intention des citoyens sera organisée au sujet de la construction du nouveau bâtiment de la mairie de Matsumoto"
     },
     {
       "source": "anshin",
