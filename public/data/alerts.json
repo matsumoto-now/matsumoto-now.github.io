@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-03T15:39:22.160Z",
+  "fetched": "2026-12-04T08:52:44.788Z",
   "items": [
     {
       "source": "important",
@@ -19,11 +19,43 @@
     },
     {
       "source": "news",
+      "title": "令和8年度松本市職員採用資格試験【11月】の第2次試験結果",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/4/220731.html",
+      "date": "2026-12-04T04:00:00.000Z",
+      "titleEn": "Results of the Second Round of the Reiwa 8 Matsumoto City Civil Service Qualifying Examination [November]",
+      "titleFr": "Résultats de la deuxième épreuve du concours de recrutement des agents de la ville de Matsumoto pour l'année Reiwa 8 [novembre]"
+    },
+    {
+      "source": "news",
+      "title": "若者△プロジェクト「つながるキッチン」参加者を募集します",
+      "link": "https://www.city.matsumoto.nagano.jp/site/kyoiku/208444.html",
+      "date": "2026-12-04T00:00:00.000Z",
+      "titleEn": "We are recruiting participants for the Youth △ Project “Connecting Kitchens”",
+      "titleFr": "Appel à candidatures pour le projet « Tsunagaru Kitchen » destiné aux jeunes △"
+    },
+    {
+      "source": "news",
+      "title": "松本市ハタチの記念式典 わかものボランティアを募集します",
+      "link": "https://www.city.matsumoto.nagano.jp/site/kyoiku/189123.html",
+      "date": "2026-12-03T15:00:00.000Z",
+      "titleEn": "Matsumoto City “Turning 20” Commemorative Ceremony: Calling for Young Volunteers",
+      "titleFr": "Cérémonie commémorative des jeunes de 20 ans à Matsumoto : appel à candidatures pour des jeunes bénévoles"
+    },
+    {
+      "source": "news",
       "title": "1月市民相談窓口のご案内",
       "link": "https://www.city.matsumoto.nagano.jp/soshiki/17/95121.html",
       "date": "2026-12-03T08:00:00.000Z",
       "titleEn": "Information on the January Citizen Consultation Desk",
       "titleFr": "Informations sur le guichet d'aide aux citoyens du mois de janvier"
+    },
+    {
+      "source": "news",
+      "title": "三献運動推進市民大会を開催します！",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/65/216880.html",
+      "date": "2026-12-02T15:00:00.000Z",
+      "titleEn": "We're holding a Citizens' Rally to Promote the \"Three Offerings\" Movement!",
+      "titleFr": "Nous organisons un rassemblement citoyen pour promouvoir le mouvement des « trois offrandes » !"
     },
     {
       "source": "news",
@@ -104,38 +136,6 @@
       "date": "2026-11-30T15:00:00.000Z",
       "titleEn": "Information on Appointments and Crowd Levels at the Civic Affairs Division Reception Desk",
       "titleFr": "Informations sur les rendez-vous à l'accueil du service des affaires civiles et sur l'affluence"
-    },
-    {
-      "source": "news",
-      "title": "令和8年度市立特別支援学校の設置に向けた説明会を開催します",
-      "link": "https://www.city.matsumoto.nagano.jp/site/kyoiku/218527.html",
-      "date": "2026-11-30T15:00:00.000Z",
-      "titleEn": "We will hold an information session regarding the establishment of a municipal special education school for the Reiwa 8 fiscal year.",
-      "titleFr": "Nous organisons une réunion d'information en vue de la création d'une école municipale spécialisée au cours de l'année Reiwa 8."
-    },
-    {
-      "source": "news",
-      "title": "史跡弘法山古墳の国史跡50周年記念シンポジウムを開催します",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/134/215223.html",
-      "date": "2026-11-30T15:00:00.000Z",
-      "titleEn": "We will hold a symposium commemorating the 50th anniversary of the designation of the Kobo-zan Kofun as a National Historic Site",
-      "titleFr": "Nous organisons un colloque à l'occasion du 50e anniversaire de la classification du tumulus de Kobo-zan en site historique national"
-    },
-    {
-      "source": "news",
-      "title": "史跡弘法山古墳の学術的な発掘調査報告書を刊行しました！",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/134/211039.html",
-      "date": "2026-11-30T15:00:00.000Z",
-      "titleEn": "We have published the academic excavation report on the Kobo-zan Kofun Historic Site!",
-      "titleFr": "Nous avons publié le rapport des fouilles archéologiques menées sur le site historique du tumulus de Kōbōzan !"
-    },
-    {
-      "source": "news",
-      "title": "松本市議会ペーパーレス会議システム使用に関する契約に係る公募型プロポーザルを実施します",
-      "link": "https://www.city.matsumoto.nagano.jp/site/gikai/219054.html",
-      "date": "2026-11-30T07:00:00.000Z",
-      "titleEn": "The Matsumoto City Council will conduct an open call for proposals regarding a contract for the use of a paperless meeting system.",
-      "titleFr": "Le conseil municipal de Matsumoto lance un appel d'offres ouvert concernant le contrat relatif à l'utilisation d'un système de réunion sans papier."
     },
     {
       "source": "anshin",
