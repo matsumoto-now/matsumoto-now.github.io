@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-04T08:52:44.788Z",
+  "fetched": "2026-12-04T17:44:56.445Z",
   "items": [
     {
       "source": "important",
@@ -59,6 +59,14 @@
     },
     {
       "source": "news",
+      "title": "松本地域の素材を使った松本オリジナルモクテル（ノンアルコールカクテル）を応援しています",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/75/218308.html",
+      "date": "2026-12-02T15:00:00.000Z",
+      "titleEn": "We support Matsumoto’s original mocktails (non-alcoholic cocktails) made with local ingredients from the Matsumoto area.",
+      "titleFr": "Nous soutenons les mocktails (cocktails sans alcool) originaux de Matsumoto, élaborés à partir de produits locaux de la région de Matsumoto."
+    },
+    {
+      "source": "news",
       "title": "市長記者会見　令和8年（2026）12月2日",
       "link": "https://www.city.matsumoto.nagano.jp/site/yokosomayorsoffice/220656.html",
       "date": "2026-12-02T06:00:00.000Z",
@@ -91,6 +99,14 @@
     },
     {
       "source": "news",
+      "title": "大会・リーグ戦におけるスポーツ施設の予約",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/239/50005.html",
+      "date": "2026-12-01T04:00:00.000Z",
+      "titleEn": "Reservations for Sports Facilities for Tournaments and League Games",
+      "titleFr": "Réservation d'installations sportives pour les compétitions et les championnats"
+    },
+    {
+      "source": "news",
       "title": "【追加募集】令和8年度松本市会計年度任用職員を募集します",
       "link": "https://www.city.matsumoto.nagano.jp/soshiki/4/198161.html",
       "date": "2026-12-01T03:00:00.000Z",
@@ -120,22 +136,6 @@
       "date": "2026-11-30T15:00:00.000Z",
       "titleEn": "[Notice of Service Termination] e-BIKE (KUROA) Now Available in the Bike-Sharing Program",
       "titleFr": "[Avis de fin de service] Lancement des vélos électriques (Kuroad) dans le service de vélos en libre-service"
-    },
-    {
-      "source": "news",
-      "title": "第4回 NEXT MATSUMOTO GATE 聴講募集",
-      "link": "https://www.city.matsumoto.nagano.jp/koho/219373.html",
-      "date": "2026-11-30T15:00:00.000Z",
-      "titleEn": "Call for Audience Members for the 4th NEXT MATSUMOTO GATE",
-      "titleFr": "Appel à inscriptions pour la 4e édition de NEXT MATSUMOTO GATE"
-    },
-    {
-      "source": "news",
-      "title": "市民課受付予約と混雑状況のご案内",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/50/2943.html",
-      "date": "2026-11-30T15:00:00.000Z",
-      "titleEn": "Information on Appointments and Crowd Levels at the Civic Affairs Division Reception Desk",
-      "titleFr": "Informations sur les rendez-vous à l'accueil du service des affaires civiles et sur l'affluence"
     },
     {
       "source": "anshin",
