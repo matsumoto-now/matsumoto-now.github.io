@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-05T00:40:56.260Z",
+  "fetched": "2026-12-05T08:49:39.752Z",
   "items": [
     {
       "source": "important",
@@ -16,6 +16,14 @@
       "date": "2026-10-19T06:00:00.000Z",
       "titleEn": "[Security Alert] Unauthorized Access to the Matsumoto Anshin Net Email System",
       "titleFr": "[Avertissement] Concernant un accès non autorisé au système de messagerie « Matsumoto Anshin Net »"
+    },
+    {
+      "source": "news",
+      "title": "モルック大会参加者募集",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/149/128201.html",
+      "date": "2026-12-05T03:00:00.000Z",
+      "titleEn": "Call for Participants in the Mölkky Tournament",
+      "titleFr": "Appel à candidatures pour le tournoi de molkky"
     },
     {
       "source": "news",
@@ -128,14 +136,6 @@
       "date": "2026-11-30T15:00:00.000Z",
       "titleEn": "Selected for the “Green Destinations TOP100 Stories 2026”",
       "titleFr": "Sélectionné dans le « Green Destinations TOP100 Stories 2026 »"
-    },
-    {
-      "source": "news",
-      "title": "【サービス終了のお知らせ】シェアサイクルにｅ-ＢＩＫＥ（ＫＵＲＯＡＤ）登場",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/221/169774.html",
-      "date": "2026-11-30T15:00:00.000Z",
-      "titleEn": "[Notice of Service Termination] e-BIKE (KUROA) Now Available in the Bike-Sharing Program",
-      "titleFr": "[Avis de fin de service] Lancement des vélos électriques (Kuroad) dans le service de vélos en libre-service"
     },
     {
       "source": "anshin",
