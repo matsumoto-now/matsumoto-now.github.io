@@ -1,21 +1,21 @@
 {
-  "fetched": "2026-12-07T04:01:45.648Z",
+  "fetched": "2026-12-07T15:58:28.038Z",
   "items": [
     {
-      "source": "important",
-      "title": "【注意喚起】松本市災害電話サービスシステムへの不正アクセスについて",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/228/218352.html",
-      "date": "2026-11-11T02:00:00.000Z",
-      "titleEn": "[Alert] Regarding Unauthorized Access to the Matsumoto City Disaster Telephone Service System",
-      "titleFr": "[Avertissement] Concernant un accès non autorisé au système de service téléphonique d'urgence de la ville de Matsumoto"
+      "source": "news",
+      "title": "松本市波田公民館",
+      "link": "https://www.city.matsumoto.nagano.jp/site/chiku-info/4248.html",
+      "date": "2026-12-07T15:00:00.000Z",
+      "titleEn": "Matsumoto City Hada Community Center",
+      "titleFr": "Centre communautaire de Hada, à Matsumoto"
     },
     {
-      "source": "important",
-      "title": "【注意喚起】松本安心ネットメールシステムへの不正アクセスについて",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/7/216138.html",
-      "date": "2026-10-19T06:00:00.000Z",
-      "titleEn": "[Security Alert] Unauthorized Access to the Matsumoto Anshin Net Email System",
-      "titleFr": "[Avertissement] Concernant un accès non autorisé au système de messagerie « Matsumoto Anshin Net »"
+      "source": "news",
+      "title": "令和９年１月途中入園の空き状況・申請フォーム",
+      "link": "https://www.city.matsumoto.nagano.jp/site/kosodate/55781.html",
+      "date": "2026-12-07T15:00:00.000Z",
+      "titleEn": "Availability and Application Form for Mid-January Reiwa 9 Enrollment",
+      "titleFr": "Disponibilités et formulaire de demande d'inscription en cours de mois de janvier de l'année Reiwa 9"
     },
     {
       "source": "news",
@@ -99,14 +99,6 @@
     },
     {
       "source": "news",
-      "title": "旧幸町保育園解体工事に伴うガス漏れについて（お詫び）",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/217/220572.html",
-      "date": "2026-12-01T08:30:00.000Z",
-      "titleEn": "Regarding a Gas Leak Associated with the Demolition of the Former Saiwaicho Daycare Center (Apology)",
-      "titleFr": "Fuite de gaz liée aux travaux de démolition de l'ancienne crèche de Saiwaicho (excuses)"
-    },
-    {
-      "source": "news",
       "title": "松本市消費生活センターからの注意喚起情報",
       "link": "https://www.city.matsumoto.nagano.jp/site/benricho/84971.html",
       "date": "2026-12-01T06:00:00.000Z",
@@ -128,14 +120,6 @@
       "date": "2026-12-01T03:00:00.000Z",
       "titleEn": "[Additional Recruitment] We are recruiting staff for fiscal year Reiwa 8 in Matsumoto City",
       "titleFr": "[Recrutement supplémentaire] Recrutement d'agents contractuels pour l'exercice budgétaire de l'année Reiwa 8 de la ville de Matsumoto"
-    },
-    {
-      "source": "news",
-      "title": "「冬の外来植物駆除講座」を開催します",
-      "link": "https://www.city.matsumoto.nagano.jp/koho/zero-carbon/219185.html",
-      "date": "2026-11-30T15:00:00.000Z",
-      "titleEn": "We will be holding a “Winter Workshop on Eradicating Invasive Plants”",
-      "titleFr": "Nous organisons un « atelier sur la lutte contre les plantes exotiques en hiver »"
     },
     {
       "source": "anshin",
