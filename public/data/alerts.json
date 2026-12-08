@@ -1,14 +1,6 @@
 {
-  "fetched": "2026-12-07T15:58:28.038Z",
+  "fetched": "2026-12-08T04:55:26.416Z",
   "items": [
-    {
-      "source": "news",
-      "title": "松本市波田公民館",
-      "link": "https://www.city.matsumoto.nagano.jp/site/chiku-info/4248.html",
-      "date": "2026-12-07T15:00:00.000Z",
-      "titleEn": "Matsumoto City Hada Community Center",
-      "titleFr": "Centre communautaire de Hada, à Matsumoto"
-    },
     {
       "source": "news",
       "title": "令和９年１月途中入園の空き状況・申請フォーム",
@@ -16,6 +8,14 @@
       "date": "2026-12-07T15:00:00.000Z",
       "titleEn": "Availability and Application Form for Mid-January Reiwa 9 Enrollment",
       "titleFr": "Disponibilités et formulaire de demande d'inscription en cours de mois de janvier de l'année Reiwa 9"
+    },
+    {
+      "source": "news",
+      "title": "【追加募集】令和8年度松本市会計年度任用職員を募集します",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/4/198161.html",
+      "date": "2026-12-07T08:00:00.000Z",
+      "titleEn": "[Additional Recruitment] We are recruiting staff for fiscal year Reiwa 8 in Matsumoto City",
+      "titleFr": "[Recrutement supplémentaire] Recrutement d'agents contractuels pour l'exercice budgétaire de l'année Reiwa 8 de la ville de Matsumoto"
     },
     {
       "source": "news",
@@ -104,22 +104,6 @@
       "date": "2026-12-01T06:00:00.000Z",
       "titleEn": "Consumer Advisory from the Matsumoto City Consumer Affairs Center",
       "titleFr": "Avis d'alerte émis par le Centre de protection des consommateurs de Matsumoto"
-    },
-    {
-      "source": "news",
-      "title": "大会・リーグ戦におけるスポーツ施設の予約",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/239/50005.html",
-      "date": "2026-12-01T04:00:00.000Z",
-      "titleEn": "Reservations for Sports Facilities for Tournaments and League Games",
-      "titleFr": "Réservation d'installations sportives pour les compétitions et les championnats"
-    },
-    {
-      "source": "news",
-      "title": "【追加募集】令和8年度松本市会計年度任用職員を募集します",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/4/198161.html",
-      "date": "2026-12-01T03:00:00.000Z",
-      "titleEn": "[Additional Recruitment] We are recruiting staff for fiscal year Reiwa 8 in Matsumoto City",
-      "titleFr": "[Recrutement supplémentaire] Recrutement d'agents contractuels pour l'exercice budgétaire de l'année Reiwa 8 de la ville de Matsumoto"
     },
     {
       "source": "anshin",
