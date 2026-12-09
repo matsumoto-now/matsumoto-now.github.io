@@ -1,6 +1,14 @@
 {
-  "fetched": "2026-12-09T02:00:10.213Z",
+  "fetched": "2026-12-09T14:40:11.271Z",
   "items": [
+    {
+      "source": "news",
+      "title": "インフルエンザ警報を発表します",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/230/221081.html",
+      "date": "2026-12-09T06:00:00.000Z",
+      "titleEn": "We are issuing an influenza alert.",
+      "titleFr": "Nous émettons une alerte à la grippe"
+    },
     {
       "source": "news",
       "title": "松本地域の素材を使った松本オリジナルモクテル（ノンアルコールカクテル）を応援しています",
@@ -88,14 +96,6 @@
       "date": "2026-12-02T15:00:00.000Z",
       "titleEn": "We're holding a Citizens' Rally to Promote the \"Three Offerings\" Movement!",
       "titleFr": "Nous organisons un rassemblement citoyen pour promouvoir le mouvement des « trois offrandes » !"
-    },
-    {
-      "source": "news",
-      "title": "市長記者会見　令和8年（2026）12月2日",
-      "link": "https://www.city.matsumoto.nagano.jp/site/yokosomayorsoffice/220656.html",
-      "date": "2026-12-02T06:00:00.000Z",
-      "titleEn": "Mayor's Press Conference, December 2, Reiwa 8 (2026)",
-      "titleFr": "Conférence de presse du maire, le 2 décembre de l'année Reiwa 8 (2026)"
     },
     {
       "source": "anshin",
