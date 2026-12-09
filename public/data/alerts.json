@@ -1,6 +1,22 @@
 {
-  "fetched": "2026-12-08T16:16:04.051Z",
+  "fetched": "2026-12-09T02:00:10.213Z",
   "items": [
+    {
+      "source": "news",
+      "title": "松本地域の素材を使った松本オリジナルモクテル（ノンアルコールカクテル）を応援しています",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/75/218308.html",
+      "date": "2026-12-08T15:00:00.000Z",
+      "titleEn": "We support Matsumoto’s original mocktails (non-alcoholic cocktails) made with local ingredients from the Matsumoto area.",
+      "titleFr": "Nous soutenons les mocktails (cocktails sans alcool) originaux de Matsumoto, élaborés à partir de produits locaux de la région de Matsumoto."
+    },
+    {
+      "source": "news",
+      "title": "所得及び課税額証明書の申請方法",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/14/77615.html",
+      "date": "2026-12-08T00:00:00.000Z",
+      "titleEn": "How to Apply for a Certificate of Income and Tax Amount",
+      "titleFr": "Comment demander une attestation de revenus et d'imposition"
+    },
     {
       "source": "news",
       "title": "令和９年１月途中入園の空き状況・申請フォーム",
@@ -72,14 +88,6 @@
       "date": "2026-12-02T15:00:00.000Z",
       "titleEn": "We're holding a Citizens' Rally to Promote the \"Three Offerings\" Movement!",
       "titleFr": "Nous organisons un rassemblement citoyen pour promouvoir le mouvement des « trois offrandes » !"
-    },
-    {
-      "source": "news",
-      "title": "松本地域の素材を使った松本オリジナルモクテル（ノンアルコールカクテル）を応援しています",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/75/218308.html",
-      "date": "2026-12-02T15:00:00.000Z",
-      "titleEn": "We support Matsumoto’s original mocktails (non-alcoholic cocktails) made with local ingredients from the Matsumoto area.",
-      "titleFr": "Nous soutenons les mocktails (cocktails sans alcool) originaux de Matsumoto, élaborés à partir de produits locaux de la région de Matsumoto."
     },
     {
       "source": "news",
