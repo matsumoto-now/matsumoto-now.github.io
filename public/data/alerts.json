@@ -1,6 +1,30 @@
 {
-  "fetched": "2026-12-09T14:40:11.271Z",
+  "fetched": "2026-12-10T05:31:11.001Z",
   "items": [
+    {
+      "source": "news",
+      "title": "若者△プロジェクト「つながるキッチン」参加者を募集します",
+      "link": "https://www.city.matsumoto.nagano.jp/site/kyoiku/208444.html",
+      "date": "2026-12-09T23:30:00.000Z",
+      "titleEn": "We are recruiting participants for the Youth △ Project “Connecting Kitchens”",
+      "titleFr": "Appel à candidatures pour le projet « Tsunagaru Kitchen » destiné aux jeunes △"
+    },
+    {
+      "source": "news",
+      "title": "全国瞬時警報システム（Ｊアラート）全国一斉情報伝達試験を実施します",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/7/2771.html",
+      "date": "2026-12-09T15:00:00.000Z",
+      "titleEn": "A Nationwide Simultaneous Information Transmission Test for the National Instant Alert System (J-Alert) Will Be Conducted",
+      "titleFr": "Un test de diffusion simultanée à l'échelle nationale du système d'alerte instantanée (J-Alert) va être effectué"
+    },
+    {
+      "source": "news",
+      "title": "年末年始にスポーツ施設を利用する皆さんへ",
+      "link": "https://www.city.matsumoto.nagano.jp/site/benricho/97535.html",
+      "date": "2026-12-09T08:00:00.000Z",
+      "titleEn": "To Everyone Using Sports Facilities During the Year-End and New Year Holidays",
+      "titleFr": "À l'attention de tous ceux qui utiliseront les installations sportives pendant les fêtes de fin d'année"
+    },
     {
       "source": "news",
       "title": "インフルエンザ警報を発表します",
@@ -67,14 +91,6 @@
     },
     {
       "source": "news",
-      "title": "若者△プロジェクト「つながるキッチン」参加者を募集します",
-      "link": "https://www.city.matsumoto.nagano.jp/site/kyoiku/208444.html",
-      "date": "2026-12-04T00:00:00.000Z",
-      "titleEn": "We are recruiting participants for the Youth △ Project “Connecting Kitchens”",
-      "titleFr": "Appel à candidatures pour le projet « Tsunagaru Kitchen » destiné aux jeunes △"
-    },
-    {
-      "source": "news",
       "title": "松本市ハタチの記念式典 わかものボランティアを募集します",
       "link": "https://www.city.matsumoto.nagano.jp/site/kyoiku/189123.html",
       "date": "2026-12-03T15:00:00.000Z",
@@ -88,14 +104,6 @@
       "date": "2026-12-03T08:00:00.000Z",
       "titleEn": "Information on the January Citizen Consultation Desk",
       "titleFr": "Informations sur le guichet d'aide aux citoyens du mois de janvier"
-    },
-    {
-      "source": "news",
-      "title": "三献運動推進市民大会を開催します！",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/65/216880.html",
-      "date": "2026-12-02T15:00:00.000Z",
-      "titleEn": "We're holding a Citizens' Rally to Promote the \"Three Offerings\" Movement!",
-      "titleFr": "Nous organisons un rassemblement citoyen pour promouvoir le mouvement des « trois offrandes » !"
     },
     {
       "source": "anshin",
