@@ -1,6 +1,54 @@
 {
-  "fetched": "2026-12-10T05:31:11.001Z",
+  "fetched": "2026-12-10T22:01:56.597Z",
   "items": [
+    {
+      "source": "news",
+      "title": "令和8年度パブリックコメント募集中",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/3/218628.html",
+      "date": "2026-12-10T15:00:00.000Z",
+      "titleEn": "Call for Public Comments for Reiwa 8 is Now Open",
+      "titleFr": "Appel à commentaires publics pour l'année Reiwa 8"
+    },
+    {
+      "source": "news",
+      "title": "「（仮称）松本市手話言語条例骨子（案）」について意見を募集します（パブリックコメント）",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/61/219404.html",
+      "date": "2026-12-10T15:00:00.000Z",
+      "titleEn": "We are soliciting comments on the “Outline of the (Tentative Title) Matsumoto City Sign Language Ordinance (Draft)” (Public Comment)",
+      "titleFr": "Appel à commentaires sur le « Projet de grandes lignes de l'ordonnance (provisoire) de la ville de Matsumoto relative à la langue des signes » (consultation publique)"
+    },
+    {
+      "source": "news",
+      "title": "「（仮称）松本市障がい者の意思疎通に関する条例骨子（案）」について意見を募集します（パブリックコメント）",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/61/219157.html",
+      "date": "2026-12-10T15:00:00.000Z",
+      "titleEn": "We are soliciting comments on the “Outline of the (Tentative Title) Matsumoto City Ordinance on Communication for Persons with Disabilities (Draft)” (Public Comment)",
+      "titleFr": "Appel à commentaires (consultation publique) concernant le « Projet de grandes lignes de l'ordonnance (à titre provisoire) de la ville de Matsumoto relative à la communication des personnes en situation de handicap »"
+    },
+    {
+      "source": "news",
+      "title": "市有財産（土地・建物）を一般競争入札で売却します",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/13/82114.html",
+      "date": "2026-12-10T15:00:00.000Z",
+      "titleEn": "City-owned property (land and buildings) will be sold through a general competitive bidding process.",
+      "titleFr": "Vente de biens municipaux (terrains et bâtiments) par appel d'offres ouvert"
+    },
+    {
+      "source": "news",
+      "title": "市長記者会見　令和8年（2026）12月10日",
+      "link": "https://www.city.matsumoto.nagano.jp/site/yokosomayorsoffice/221237.html",
+      "date": "2026-12-10T07:00:00.000Z",
+      "titleEn": "Mayor's Press Conference, December 10, Reiwa 8 (2026)",
+      "titleFr": "Conférence de presse du maire, le 10 décembre de l'année Reiwa 8 (2026)"
+    },
+    {
+      "source": "news",
+      "title": "【スポーツ施設】スマートロックのご案内・年末年始に利用する方は12月28日までにお支払いください",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/239/203307.html",
+      "date": "2026-12-10T07:00:00.000Z",
+      "titleEn": "[Sports Facilities] Information on Smart Locks: If you plan to use the facilities during the year-end and New Year’s holidays, please make your payment by December 28.",
+      "titleFr": "[Installations sportives] Informations sur les serrures intelligentes : les personnes souhaitant utiliser les installations pendant les fêtes de fin d'année sont priées d'effectuer leur paiement avant le 28 décembre."
+    },
     {
       "source": "news",
       "title": "若者△プロジェクト「つながるキッチン」参加者を募集します",
@@ -72,38 +120,6 @@
       "date": "2026-12-06T15:00:00.000Z",
       "titleEn": "We will hold a public information session on the project to remove hazardous trees at the Former Matsumoto High School, a Designated Important Cultural Property",
       "titleFr": "Une réunion d'information à l'intention des citoyens sera organisée au sujet du projet d'abattage des arbres présentant un danger à l'ancienne école secondaire de Matsumoto, classée bien culturel important"
-    },
-    {
-      "source": "news",
-      "title": "モルック大会参加者募集",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/149/128201.html",
-      "date": "2026-12-05T03:00:00.000Z",
-      "titleEn": "Call for Participants in the Mölkky Tournament",
-      "titleFr": "Appel à candidatures pour le tournoi de molkky"
-    },
-    {
-      "source": "news",
-      "title": "令和8年度松本市職員採用資格試験【11月】の第2次試験結果",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/4/220731.html",
-      "date": "2026-12-04T04:00:00.000Z",
-      "titleEn": "Results of the Second Round of the Reiwa 8 Matsumoto City Civil Service Qualifying Examination [November]",
-      "titleFr": "Résultats de la deuxième épreuve du concours de recrutement des agents de la ville de Matsumoto pour l'année Reiwa 8 [novembre]"
-    },
-    {
-      "source": "news",
-      "title": "松本市ハタチの記念式典 わかものボランティアを募集します",
-      "link": "https://www.city.matsumoto.nagano.jp/site/kyoiku/189123.html",
-      "date": "2026-12-03T15:00:00.000Z",
-      "titleEn": "Matsumoto City “Turning 20” Commemorative Ceremony: Calling for Young Volunteers",
-      "titleFr": "Cérémonie commémorative des jeunes de 20 ans à Matsumoto : appel à candidatures pour des jeunes bénévoles"
-    },
-    {
-      "source": "news",
-      "title": "1月市民相談窓口のご案内",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/17/95121.html",
-      "date": "2026-12-03T08:00:00.000Z",
-      "titleEn": "Information on the January Citizen Consultation Desk",
-      "titleFr": "Informations sur le guichet d'aide aux citoyens du mois de janvier"
     },
     {
       "source": "anshin",
