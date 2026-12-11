@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-10T22:01:56.597Z",
+  "fetched": "2026-12-11T11:41:04.724Z",
   "items": [
     {
       "source": "news",
@@ -51,11 +51,27 @@
     },
     {
       "source": "news",
+      "title": "働き方改革先進企業認定制度「松本しろまる」",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/75/218623.html",
+      "date": "2026-12-10T04:00:00.000Z",
+      "titleEn": "\"Matsumoto Shiromaru\"—Certification Program for Companies Leading the Way in Work-Style Reform",
+      "titleFr": "Système de certification des entreprises pionnières en matière de réforme des modes de travail « Matsumoto Shiromaru »"
+    },
+    {
+      "source": "news",
       "title": "若者△プロジェクト「つながるキッチン」参加者を募集します",
       "link": "https://www.city.matsumoto.nagano.jp/site/kyoiku/208444.html",
       "date": "2026-12-09T23:30:00.000Z",
       "titleEn": "We are recruiting participants for the Youth △ Project “Connecting Kitchens”",
       "titleFr": "Appel à candidatures pour le projet « Tsunagaru Kitchen » destiné aux jeunes △"
+    },
+    {
+      "source": "news",
+      "title": "移動採血車による献血会場のお知らせ",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/65/1863.html",
+      "date": "2026-12-09T15:00:00.000Z",
+      "titleEn": "Notice Regarding Blood Donation Events at the Mobile Blood Collection Vehicle",
+      "titleFr": "Annonce concernant le site de don du sang organisé par le bus de collecte mobile"
     },
     {
       "source": "news",
@@ -104,22 +120,6 @@
       "date": "2026-12-07T15:00:00.000Z",
       "titleEn": "Availability and Application Form for Mid-January Reiwa 9 Enrollment",
       "titleFr": "Disponibilités et formulaire de demande d'inscription en cours de mois de janvier de l'année Reiwa 9"
-    },
-    {
-      "source": "news",
-      "title": "【追加募集】令和8年度松本市会計年度任用職員を募集します",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/4/198161.html",
-      "date": "2026-12-07T08:00:00.000Z",
-      "titleEn": "[Additional Recruitment] We are recruiting staff for fiscal year Reiwa 8 in Matsumoto City",
-      "titleFr": "[Recrutement supplémentaire] Recrutement d'agents contractuels pour l'exercice budgétaire de l'année Reiwa 8 de la ville de Matsumoto"
-    },
-    {
-      "source": "news",
-      "title": "重要文化財旧松本高等学校危険木伐採等事業の市民説明会を開催します",
-      "link": "https://www.city.matsumoto.nagano.jp/site/chiku-info/220843.html",
-      "date": "2026-12-06T15:00:00.000Z",
-      "titleEn": "We will hold a public information session on the project to remove hazardous trees at the Former Matsumoto High School, a Designated Important Cultural Property",
-      "titleFr": "Une réunion d'information à l'intention des citoyens sera organisée au sujet du projet d'abattage des arbres présentant un danger à l'ancienne école secondaire de Matsumoto, classée bien culturel important"
     },
     {
       "source": "anshin",
