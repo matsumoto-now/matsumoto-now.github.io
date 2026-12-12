@@ -1,6 +1,22 @@
 {
-  "fetched": "2026-12-11T11:41:04.724Z",
+  "fetched": "2026-12-12T05:16:08.118Z",
   "items": [
+    {
+      "source": "news",
+      "title": "市民課 休日窓口のご案内",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/50/2949.html",
+      "date": "2026-12-11T15:00:00.000Z",
+      "titleEn": "Citizens' Affairs Division: Information on Holiday Services",
+      "titleFr": "Service des affaires civiles – Informations sur les guichets ouverts les jours fériés"
+    },
+    {
+      "source": "news",
+      "title": "大会・リーグ戦におけるスポーツ施設予約のご案内",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/239/50005.html",
+      "date": "2026-12-11T06:00:00.000Z",
+      "titleEn": "Information on Reserving Sports Facilities for Tournaments and League Games",
+      "titleFr": "Informations sur la réservation des installations sportives pour les tournois et les championnats"
+    },
     {
       "source": "news",
       "title": "令和8年度パブリックコメント募集中",
@@ -104,22 +120,6 @@
       "date": "2026-12-08T15:00:00.000Z",
       "titleEn": "We support Matsumoto’s original mocktails (non-alcoholic cocktails) made with local ingredients from the Matsumoto area.",
       "titleFr": "Nous soutenons les mocktails (cocktails sans alcool) originaux de Matsumoto, élaborés à partir de produits locaux de la région de Matsumoto."
-    },
-    {
-      "source": "news",
-      "title": "所得及び課税額証明書の申請方法",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/14/77615.html",
-      "date": "2026-12-08T00:00:00.000Z",
-      "titleEn": "How to Apply for a Certificate of Income and Tax Amount",
-      "titleFr": "Comment demander une attestation de revenus et d'imposition"
-    },
-    {
-      "source": "news",
-      "title": "令和９年１月途中入園の空き状況・申請フォーム",
-      "link": "https://www.city.matsumoto.nagano.jp/site/kosodate/55781.html",
-      "date": "2026-12-07T15:00:00.000Z",
-      "titleEn": "Availability and Application Form for Mid-January Reiwa 9 Enrollment",
-      "titleFr": "Disponibilités et formulaire de demande d'inscription en cours de mois de janvier de l'année Reiwa 9"
     },
     {
       "source": "anshin",
