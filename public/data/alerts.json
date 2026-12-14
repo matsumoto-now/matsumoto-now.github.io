@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-13T09:01:09.115Z",
+  "fetched": "2026-12-14T01:14:29.819Z",
   "items": [
     {
       "source": "news",
@@ -16,6 +16,14 @@
       "date": "2026-12-11T06:00:00.000Z",
       "titleEn": "Information on Reserving Sports Facilities for Tournaments and League Games",
       "titleFr": "Informations sur la réservation des installations sportives pour les tournois et les championnats"
+    },
+    {
+      "source": "news",
+      "title": "移動採血車による献血会場のお知らせ",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/65/1863.html",
+      "date": "2026-12-10T15:00:00.000Z",
+      "titleEn": "Notice Regarding Blood Donation Events at the Mobile Blood Collection Vehicle",
+      "titleFr": "Annonce concernant le site de don du sang organisé par le bus de collecte mobile"
     },
     {
       "source": "news",
@@ -80,14 +88,6 @@
       "date": "2026-12-09T23:30:00.000Z",
       "titleEn": "We are recruiting participants for the Youth △ Project “Connecting Kitchens”",
       "titleFr": "Appel à candidatures pour le projet « Tsunagaru Kitchen » destiné aux jeunes △"
-    },
-    {
-      "source": "news",
-      "title": "移動採血車による献血会場のお知らせ",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/65/1863.html",
-      "date": "2026-12-09T15:00:00.000Z",
-      "titleEn": "Notice Regarding Blood Donation Events at the Mobile Blood Collection Vehicle",
-      "titleFr": "Annonce concernant le site de don du sang organisé par le bus de collecte mobile"
     },
     {
       "source": "news",
