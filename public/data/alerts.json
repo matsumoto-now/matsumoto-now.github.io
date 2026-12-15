@@ -1,6 +1,86 @@
 {
-  "fetched": "2026-12-14T16:06:40.477Z",
+  "fetched": "2026-12-15T12:55:13.335Z",
   "items": [
+    {
+      "source": "important",
+      "title": "麻しん（はしか）感染拡大防止に関するお知らせ",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/230/221470.html",
+      "date": "2026-12-15T06:00:00.000Z",
+      "titleEn": "Notice Regarding Measures to Prevent the Spread of Measles",
+      "titleFr": "Avis concernant la prévention de la propagation de la rougeole"
+    },
+    {
+      "source": "important",
+      "title": "【注意喚起】市長になりすましたメールやLINEに注意してください",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/0/206956.html",
+      "date": "2026-12-14T15:00:00.000Z",
+      "titleEn": "[Warning] Please be wary of emails and LINE messages impersonating the mayor",
+      "titleFr": "[Avertissement] Méfiez-vous des e-mails et des messages LINE prétendant provenir du maire"
+    },
+    {
+      "source": "news",
+      "title": "麻しん（はしか）感染拡大防止に関するお知らせ",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/230/221470.html",
+      "date": "2026-12-15T06:00:00.000Z",
+      "titleEn": "Notice Regarding Measures to Prevent the Spread of Measles",
+      "titleFr": "Avis concernant la prévention de la propagation de la rougeole"
+    },
+    {
+      "source": "news",
+      "title": "【受付終了】令和９年１月途中入園の空き状況・申請フォーム",
+      "link": "https://www.city.matsumoto.nagano.jp/site/kosodate/55781.html",
+      "date": "2026-12-15T08:15:00.000Z",
+      "titleEn": "[Registration Closed] Availability and Application Form for Mid-January Reiwa 9 Enrollment",
+      "titleFr": "[Inscriptions closes] Disponibilités et formulaire de demande d'inscription pour une entrée en cours de mois de janvier de l'année Reiwa 9"
+    },
+    {
+      "source": "news",
+      "title": "1月市民相談窓口のご案内",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/17/95121.html",
+      "date": "2026-12-15T06:00:00.000Z",
+      "titleEn": "Information on the January Citizen Consultation Desk",
+      "titleFr": "Informations sur le guichet d'aide aux citoyens du mois de janvier"
+    },
+    {
+      "source": "news",
+      "title": "司法書士オンライン相談のご案内",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/17/123829.html",
+      "date": "2026-12-15T00:00:00.000Z",
+      "titleEn": "Information on Online Consultations with Judicial Scriveners",
+      "titleFr": "Informations sur les consultations en ligne avec un notaire"
+    },
+    {
+      "source": "news",
+      "title": "松本市公共施設等総合管理計画（案）に対するご意見を募集します（パブリックコメント）",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/9/220303.html",
+      "date": "2026-12-14T23:30:00.000Z",
+      "titleEn": "We are soliciting comments on the Draft Matsumoto City Comprehensive Management Plan for Public Facilities (Public Comment Period)",
+      "titleFr": "Appel à commentaires sur le projet de plan global de gestion des équipements publics de la ville de Matsumoto (consultation publique)"
+    },
+    {
+      "source": "news",
+      "title": "市場開放デーを開催します",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/72/190329.html",
+      "date": "2026-12-14T15:00:00.000Z",
+      "titleEn": "We're hosting a Market Open House",
+      "titleFr": "Nous organisons une journée portes ouvertes au marché"
+    },
+    {
+      "source": "news",
+      "title": "【注意喚起】市長になりすましたメールやLINEに注意してください",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/0/206956.html",
+      "date": "2026-12-14T15:00:00.000Z",
+      "titleEn": "[Warning] Please be wary of emails and LINE messages impersonating the mayor",
+      "titleFr": "[Avertissement] Méfiez-vous des e-mails et des messages LINE prétendant provenir du maire"
+    },
+    {
+      "source": "news",
+      "title": "【追加募集】令和8年度松本市会計年度任用職員を募集します",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/4/198161.html",
+      "date": "2026-12-14T08:00:00.000Z",
+      "titleEn": "[Additional Recruitment] We are recruiting staff for fiscal year Reiwa 8 in Matsumoto City",
+      "titleFr": "[Recrutement supplémentaire] Recrutement d'agents contractuels pour l'exercice budgétaire de l'année Reiwa 8 de la ville de Matsumoto"
+    },
     {
       "source": "news",
       "title": "大会・リーグ戦におけるスポーツ施設予約のご案内",
@@ -56,70 +136,6 @@
       "date": "2026-12-10T07:00:00.000Z",
       "titleEn": "Mayor's Press Conference, December 10, Reiwa 8 (2026)",
       "titleFr": "Conférence de presse du maire, le 10 décembre de l'année Reiwa 8 (2026)"
-    },
-    {
-      "source": "news",
-      "title": "【スポーツ施設】スマートロックのご案内・年末年始に利用する方は12月28日までにお支払いください",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/239/203307.html",
-      "date": "2026-12-10T07:00:00.000Z",
-      "titleEn": "[Sports Facilities] Information on Smart Locks: If you plan to use the facilities during the year-end and New Year’s holidays, please make your payment by December 28.",
-      "titleFr": "[Installations sportives] Informations sur les serrures intelligentes : les personnes souhaitant utiliser les installations pendant les fêtes de fin d'année sont priées d'effectuer leur paiement avant le 28 décembre."
-    },
-    {
-      "source": "news",
-      "title": "働き方改革先進企業認定制度「松本しろまる」",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/75/218623.html",
-      "date": "2026-12-10T04:00:00.000Z",
-      "titleEn": "\"Matsumoto Shiromaru\"—Certification Program for Companies Leading the Way in Work-Style Reform",
-      "titleFr": "Système de certification des entreprises pionnières en matière de réforme des modes de travail « Matsumoto Shiromaru »"
-    },
-    {
-      "source": "news",
-      "title": "若者△プロジェクト「つながるキッチン」参加者を募集します",
-      "link": "https://www.city.matsumoto.nagano.jp/site/kyoiku/208444.html",
-      "date": "2026-12-09T23:30:00.000Z",
-      "titleEn": "We are recruiting participants for the Youth △ Project “Connecting Kitchens”",
-      "titleFr": "Appel à candidatures pour le projet « Tsunagaru Kitchen » destiné aux jeunes △"
-    },
-    {
-      "source": "news",
-      "title": "全国瞬時警報システム（Ｊアラート）全国一斉情報伝達試験を実施します",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/7/2771.html",
-      "date": "2026-12-09T15:00:00.000Z",
-      "titleEn": "A Nationwide Simultaneous Information Transmission Test for the National Instant Alert System (J-Alert) Will Be Conducted",
-      "titleFr": "Un test de diffusion simultanée à l'échelle nationale du système d'alerte instantanée (J-Alert) va être effectué"
-    },
-    {
-      "source": "news",
-      "title": "年末年始にスポーツ施設を利用する皆さんへ",
-      "link": "https://www.city.matsumoto.nagano.jp/site/benricho/97535.html",
-      "date": "2026-12-09T08:00:00.000Z",
-      "titleEn": "To Everyone Using Sports Facilities During the Year-End and New Year Holidays",
-      "titleFr": "À l'attention de tous ceux qui utiliseront les installations sportives pendant les fêtes de fin d'année"
-    },
-    {
-      "source": "news",
-      "title": "インフルエンザ警報を発表します",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/230/221081.html",
-      "date": "2026-12-09T06:00:00.000Z",
-      "titleEn": "We are issuing an influenza alert.",
-      "titleFr": "Nous émettons une alerte à la grippe"
-    },
-    {
-      "source": "news",
-      "title": "松本地域の素材を使った松本オリジナルモクテル（ノンアルコールカクテル）を応援しています",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/75/218308.html",
-      "date": "2026-12-08T15:00:00.000Z",
-      "titleEn": "We support Matsumoto’s original mocktails (non-alcoholic cocktails) made with local ingredients from the Matsumoto area.",
-      "titleFr": "Nous soutenons les mocktails (cocktails sans alcool) originaux de Matsumoto, élaborés à partir de produits locaux de la région de Matsumoto."
-    },
-    {
-      "source": "news",
-      "title": "所得及び課税額証明書の申請方法",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/14/77615.html",
-      "date": "2026-12-08T00:00:00.000Z",
-      "titleEn": "How to Apply for a Certificate of Income and Tax Amount",
-      "titleFr": "Comment demander une attestation de revenus et d'imposition"
     },
     {
       "source": "anshin",
