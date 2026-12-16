@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-15T12:55:13.335Z",
+  "fetched": "2026-12-16T06:20:59.989Z",
   "items": [
     {
       "source": "important",
@@ -11,8 +11,16 @@
     },
     {
       "source": "important",
+      "title": "「松本市公式ホームページ」音声読み上げ機能が利用できません",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/216/221591.html",
+      "date": "2026-12-16T06:00:00.000Z",
+      "titleEn": "The text-to-speech feature is not available on the \"Matsumoto City Official Website.\"",
+      "titleFr": "La fonction de lecture à voix haute du « site officiel de la ville de Matsumoto » n'est pas disponible."
+    },
+    {
+      "source": "important",
       "title": "【注意喚起】市長になりすましたメールやLINEに注意してください",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/0/206956.html",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/216/206956.html",
       "date": "2026-12-14T15:00:00.000Z",
       "titleEn": "[Warning] Please be wary of emails and LINE messages impersonating the mayor",
       "titleFr": "[Avertissement] Méfiez-vous des e-mails et des messages LINE prétendant provenir du maire"
@@ -24,6 +32,46 @@
       "date": "2026-12-15T06:00:00.000Z",
       "titleEn": "Notice Regarding Measures to Prevent the Spread of Measles",
       "titleFr": "Avis concernant la prévention de la propagation de la rougeole"
+    },
+    {
+      "source": "news",
+      "title": "「松本市公式ホームページ」音声読み上げ機能が利用できません",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/216/221591.html",
+      "date": "2026-12-16T06:00:00.000Z",
+      "titleEn": "The text-to-speech feature is not available on the \"Matsumoto City Official Website.\"",
+      "titleFr": "La fonction de lecture à voix haute du « site officiel de la ville de Matsumoto » n'est pas disponible."
+    },
+    {
+      "source": "news",
+      "title": "松本市公共施設等総合管理計画（案）に対するご意見を募集します（パブリックコメント）",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/9/220303.html",
+      "date": "2026-12-15T23:30:00.000Z",
+      "titleEn": "We are soliciting comments on the Draft Matsumoto City Comprehensive Management Plan for Public Facilities (Public Comment Period)",
+      "titleFr": "Appel à commentaires sur le projet de plan global de gestion des équipements publics de la ville de Matsumoto (consultation publique)"
+    },
+    {
+      "source": "news",
+      "title": "松本市役所新庁舎建設に関する市民説明会を開催します",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/246/219016.html",
+      "date": "2026-12-15T15:00:00.000Z",
+      "titleEn": "We will hold a public information session regarding the construction of the new Matsumoto City Hall building",
+      "titleFr": "Une réunion d'information à l'intention des citoyens sera organisée au sujet de la construction du nouveau bâtiment de la mairie de Matsumoto"
+    },
+    {
+      "source": "news",
+      "title": "令和9年4月保育施設入園申込の受付・必要書類",
+      "link": "https://www.city.matsumoto.nagano.jp/site/kosodate/91265.html",
+      "date": "2026-12-15T15:00:00.000Z",
+      "titleEn": "Reiwa 9 April: Application Acceptance and Required Documents for Childcare Facilities",
+      "titleFr": "Réception des demandes d'inscription dans les structures d'accueil pour enfants en avril de l'année Reiwa 9 et documents requis"
+    },
+    {
+      "source": "news",
+      "title": "令和9年度4月入園二次申込みのご案内",
+      "link": "https://www.city.matsumoto.nagano.jp/site/kosodate/97925.html",
+      "date": "2026-12-15T15:00:00.000Z",
+      "titleEn": "Notice Regarding the Second Round of Applications for Enrollment in April of Reiwa 9",
+      "titleFr": "Informations concernant la deuxième phase d'inscriptions pour la rentrée d'avril de l'année Reiwa 9"
     },
     {
       "source": "news",
@@ -51,11 +99,11 @@
     },
     {
       "source": "news",
-      "title": "松本市公共施設等総合管理計画（案）に対するご意見を募集します（パブリックコメント）",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/9/220303.html",
-      "date": "2026-12-14T23:30:00.000Z",
-      "titleEn": "We are soliciting comments on the Draft Matsumoto City Comprehensive Management Plan for Public Facilities (Public Comment Period)",
-      "titleFr": "Appel à commentaires sur le projet de plan global de gestion des équipements publics de la ville de Matsumoto (consultation publique)"
+      "title": "【注意喚起】市長になりすましたメールやLINEに注意してください",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/216/206956.html",
+      "date": "2026-12-14T15:00:00.000Z",
+      "titleEn": "[Warning] Please be wary of emails and LINE messages impersonating the mayor",
+      "titleFr": "[Avertissement] Méfiez-vous des e-mails et des messages LINE prétendant provenir du maire"
     },
     {
       "source": "news",
@@ -64,14 +112,6 @@
       "date": "2026-12-14T15:00:00.000Z",
       "titleEn": "We're hosting a Market Open House",
       "titleFr": "Nous organisons une journée portes ouvertes au marché"
-    },
-    {
-      "source": "news",
-      "title": "【注意喚起】市長になりすましたメールやLINEに注意してください",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/0/206956.html",
-      "date": "2026-12-14T15:00:00.000Z",
-      "titleEn": "[Warning] Please be wary of emails and LINE messages impersonating the mayor",
-      "titleFr": "[Avertissement] Méfiez-vous des e-mails et des messages LINE prétendant provenir du maire"
     },
     {
       "source": "news",
@@ -104,38 +144,6 @@
       "date": "2026-12-10T15:00:00.000Z",
       "titleEn": "Notice Regarding Blood Donation Events at the Mobile Blood Collection Vehicle",
       "titleFr": "Annonce concernant le site de don du sang organisé par le bus de collecte mobile"
-    },
-    {
-      "source": "news",
-      "title": "「（仮称）松本市手話言語条例骨子（案）」について意見を募集します（パブリックコメント）",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/61/219404.html",
-      "date": "2026-12-10T15:00:00.000Z",
-      "titleEn": "We are soliciting comments on the “Outline of the (Tentative Title) Matsumoto City Sign Language Ordinance (Draft)” (Public Comment)",
-      "titleFr": "Appel à commentaires sur le « Projet de grandes lignes de l'ordonnance (provisoire) de la ville de Matsumoto relative à la langue des signes » (consultation publique)"
-    },
-    {
-      "source": "news",
-      "title": "「（仮称）松本市障がい者の意思疎通に関する条例骨子（案）」について意見を募集します（パブリックコメント）",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/61/219157.html",
-      "date": "2026-12-10T15:00:00.000Z",
-      "titleEn": "We are soliciting comments on the “Outline of the (Tentative Title) Matsumoto City Ordinance on Communication for Persons with Disabilities (Draft)” (Public Comment)",
-      "titleFr": "Appel à commentaires (consultation publique) concernant le « Projet de grandes lignes de l'ordonnance (à titre provisoire) de la ville de Matsumoto relative à la communication des personnes en situation de handicap »"
-    },
-    {
-      "source": "news",
-      "title": "市有財産（土地・建物）を一般競争入札で売却します",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/13/82114.html",
-      "date": "2026-12-10T15:00:00.000Z",
-      "titleEn": "City-owned property (land and buildings) will be sold through a general competitive bidding process.",
-      "titleFr": "Vente de biens municipaux (terrains et bâtiments) par appel d'offres ouvert"
-    },
-    {
-      "source": "news",
-      "title": "市長記者会見　令和8年（2026）12月10日",
-      "link": "https://www.city.matsumoto.nagano.jp/site/yokosomayorsoffice/221237.html",
-      "date": "2026-12-10T07:00:00.000Z",
-      "titleEn": "Mayor's Press Conference, December 10, Reiwa 8 (2026)",
-      "titleFr": "Conférence de presse du maire, le 10 décembre de l'année Reiwa 8 (2026)"
     },
     {
       "source": "anshin",
