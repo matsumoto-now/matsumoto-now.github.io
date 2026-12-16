@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-16T06:20:59.989Z",
+  "fetched": "2026-12-16T17:28:33.978Z",
   "items": [
     {
       "source": "important",
@@ -35,6 +35,22 @@
     },
     {
       "source": "news",
+      "title": "松本市役所新庁舎建設に関する市民説明会を開催します",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/246/219016.html",
+      "date": "2026-12-16T10:00:00.000Z",
+      "titleEn": "We will hold a public information session regarding the construction of the new Matsumoto City Hall building",
+      "titleFr": "Une réunion d'information à l'intention des citoyens sera organisée au sujet de la construction du nouveau bâtiment de la mairie de Matsumoto"
+    },
+    {
+      "source": "news",
+      "title": "市長記者会見　令和8年（2026）12月16日",
+      "link": "https://www.city.matsumoto.nagano.jp/site/yokosomayorsoffice/221600.html",
+      "date": "2026-12-16T07:00:00.000Z",
+      "titleEn": "Mayor's Press Conference, December 16, Reiwa 8 (2026)",
+      "titleFr": "Conférence de presse du maire, le 16 décembre de l'année Reiwa 8 (2026)"
+    },
+    {
+      "source": "news",
       "title": "「松本市公式ホームページ」音声読み上げ機能が利用できません",
       "link": "https://www.city.matsumoto.nagano.jp/soshiki/216/221591.html",
       "date": "2026-12-16T06:00:00.000Z",
@@ -43,19 +59,19 @@
     },
     {
       "source": "news",
+      "title": "大会・リーグ戦におけるスポーツ施設予約のご案内",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/239/50005.html",
+      "date": "2026-12-16T03:00:00.000Z",
+      "titleEn": "Information on Reserving Sports Facilities for Tournaments and League Games",
+      "titleFr": "Informations sur la réservation des installations sportives pour les tournois et les championnats"
+    },
+    {
+      "source": "news",
       "title": "松本市公共施設等総合管理計画（案）に対するご意見を募集します（パブリックコメント）",
       "link": "https://www.city.matsumoto.nagano.jp/soshiki/9/220303.html",
       "date": "2026-12-15T23:30:00.000Z",
       "titleEn": "We are soliciting comments on the Draft Matsumoto City Comprehensive Management Plan for Public Facilities (Public Comment Period)",
       "titleFr": "Appel à commentaires sur le projet de plan global de gestion des équipements publics de la ville de Matsumoto (consultation publique)"
-    },
-    {
-      "source": "news",
-      "title": "松本市役所新庁舎建設に関する市民説明会を開催します",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/246/219016.html",
-      "date": "2026-12-15T15:00:00.000Z",
-      "titleEn": "We will hold a public information session regarding the construction of the new Matsumoto City Hall building",
-      "titleFr": "Une réunion d'information à l'intention des citoyens sera organisée au sujet de la construction du nouveau bâtiment de la mairie de Matsumoto"
     },
     {
       "source": "news",
@@ -123,27 +139,11 @@
     },
     {
       "source": "news",
-      "title": "大会・リーグ戦におけるスポーツ施設予約のご案内",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/239/50005.html",
-      "date": "2026-12-14T05:00:00.000Z",
-      "titleEn": "Information on Reserving Sports Facilities for Tournaments and League Games",
-      "titleFr": "Informations sur la réservation des installations sportives pour les tournois et les championnats"
-    },
-    {
-      "source": "news",
       "title": "市民課 休日窓口のご案内",
       "link": "https://www.city.matsumoto.nagano.jp/soshiki/50/2949.html",
       "date": "2026-12-11T15:00:00.000Z",
       "titleEn": "Citizens' Affairs Division: Information on Holiday Services",
       "titleFr": "Service des affaires civiles – Informations sur les guichets ouverts les jours fériés"
-    },
-    {
-      "source": "news",
-      "title": "移動採血車による献血会場のお知らせ",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/65/1863.html",
-      "date": "2026-12-10T15:00:00.000Z",
-      "titleEn": "Notice Regarding Blood Donation Events at the Mobile Blood Collection Vehicle",
-      "titleFr": "Annonce concernant le site de don du sang organisé par le bus de collecte mobile"
     },
     {
       "source": "anshin",
