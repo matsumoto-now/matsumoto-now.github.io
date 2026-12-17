@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-17T11:28:07.266Z",
+  "fetched": "2026-12-17T17:18:19.200Z",
   "items": [
     {
       "source": "important",
@@ -32,6 +32,22 @@
       "date": "2026-12-15T06:00:00.000Z",
       "titleEn": "Notice Regarding Measures to Prevent the Spread of Measles",
       "titleFr": "Avis concernant la prévention de la propagation de la rougeole"
+    },
+    {
+      "source": "news",
+      "title": "第11回地域食材を考える異業種交流会を開催します",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/72/98962.html",
+      "date": "2026-12-17T15:00:00.000Z",
+      "titleEn": "We will be holding the 11th Cross-Industry Networking Event on Local Ingredients",
+      "titleFr": "Nous organisons la 11e édition de la rencontre interprofessionnelle consacrée aux produits locaux"
+    },
+    {
+      "source": "news",
+      "title": "第４次松本市地域づくり実行計画（案）に対するご意見を募集します（パブリックコメント）",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/49/208853.html",
+      "date": "2026-12-17T15:00:00.000Z",
+      "titleEn": "We are soliciting comments on the Draft 4th Matsumoto City Community Development Action Plan (Public Comment Period)",
+      "titleFr": "Appel à commentaires sur le projet de 4e plan d'action pour le développement territorial de la ville de Matsumoto (consultation publique)"
     },
     {
       "source": "news",
@@ -128,22 +144,6 @@
       "date": "2026-12-15T00:00:00.000Z",
       "titleEn": "Information on Online Consultations with Judicial Scriveners",
       "titleFr": "Informations sur les consultations en ligne avec un notaire"
-    },
-    {
-      "source": "news",
-      "title": "【注意喚起】市長になりすましたメールやLINEに注意してください",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/216/206956.html",
-      "date": "2026-12-14T15:00:00.000Z",
-      "titleEn": "[Warning] Please be wary of emails and LINE messages impersonating the mayor",
-      "titleFr": "[Avertissement] Méfiez-vous des e-mails et des messages LINE prétendant provenir du maire"
-    },
-    {
-      "source": "news",
-      "title": "市場開放デーを開催します",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/72/190329.html",
-      "date": "2026-12-14T15:00:00.000Z",
-      "titleEn": "We're hosting a Market Open House",
-      "titleFr": "Nous organisons une journée portes ouvertes au marché"
     },
     {
       "source": "anshin",
