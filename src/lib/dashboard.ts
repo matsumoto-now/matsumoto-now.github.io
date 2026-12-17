@@ -777,7 +777,13 @@ async function initStations(lang: Lang, t: (k: UIKey) => string): Promise<void> 
 function initSun(lang: Lang, t: (k: UIKey) => string): void {
   const host = widget('sun');
   if (!host) return;
-  const now = new Date();
+  let now = new Date();
+  // dev only: ?sunAt=01:00 previews the card at another JST time today
+  const sunAt = import.meta.env.DEV && new URLSearchParams(location.search).get('sunAt');
+  if (sunAt && /^\d{1,2}:\d{2}$/.test(sunAt)) {
+    const [h, m] = sunAt.split(':').map(Number);
+    now = new Date(jstDayStart(now).getTime() + (h * 60 + m) * 60000);
+  }
   const s = sunInfo(now);
   host.textContent = '';
 
@@ -818,9 +824,13 @@ function initSun(lang: Lang, t: (k: UIKey) => string): void {
     el('text', { x: X(start + h * 3600000), y: H - 4, class: 'sun-tick', 'text-anchor': h === 0 ? 'start' : h === 24 ? 'end' : 'middle' }, `${h}:00`);
   }
   const nx = X(now.getTime()), ny = Y(s.altitude);
-  el('line', { x1: nx, y1: top - 8, x2: nx, y2: H - 18, class: 'sun-now-line' });
+  el('line', { x1: nx, y1: top + 4, x2: nx, y2: H - 18, class: 'sun-now-line' });
   el('circle', { cx: nx, cy: ny, r: 7, class: s.altitude > -0.833 ? 'sun-dot' : 'sun-dot below' });
-  el('text', { x: Math.min(W - 30, Math.max(30, nx)), y: top - 2, class: 'sun-now', 'text-anchor': 'middle' }, `${t('sun.now')} ${fmtTime(now, lang)}`);
+  // near an edge, anchor the label on that side so it grows inward instead of
+  // being clipped ("Maintenant 21:33" is ~100px wide)
+  const nowAnchor = nx > W * 0.75 ? 'end' : nx < W * 0.25 ? 'start' : 'middle';
+  const nowX = nowAnchor === 'end' ? Math.min(W - 2, nx + 6) : nowAnchor === 'start' ? Math.max(2, nx - 6) : nx;
+  el('text', { x: nowX, y: top - 2, class: 'sun-now', 'text-anchor': nowAnchor }, `${t('sun.now')} ${fmtTime(now, lang)}`);
   host.appendChild(svg);
 
   const head = make('div', 'sun-head');
