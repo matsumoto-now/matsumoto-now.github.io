@@ -9,6 +9,7 @@ export function getStaticPaths() {
 
 const lang = asLang(Astro.params.lang);
 const t = useTranslations(lang);
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 ---
 
 <Base lang={lang} title={t('nav.dashboard')} description={t('site.tagline')} active="dashboard">
@@ -23,6 +24,16 @@ const t = useTranslations(lang);
         </section>
       )
     }
+
+    <figure class="place-strip col-12" data-place-photo
+      data-alts={JSON.stringify(Object.fromEntries(['cherry','alps','kamikochi','castle','castleSnow','castleAlps','castleNight'].map((k) => [k, t(`photo.${k}` as any)])))}>
+      {/* src is set by the script below, so only the day's photo is fetched */}
+      <img width="2240" height="1018" decoding="async" alt="" />
+      <noscript>
+        <img src={`${base}images/place/spring-castle-alps-1600.webp`} width="1600" height="727" alt={t('photo.alps')} />
+      </noscript>
+      <figcaption></figcaption>
+    </figure>
 
     {
       /* Who to call, in the order you would need them: the three numbers for
@@ -106,6 +117,27 @@ const t = useTranslations(lang);
 </Base>
 
 <script>
+  import { pickPhoto } from '../../lib/place-photos';
+  {
+    const fig = document.querySelector<HTMLElement>('[data-place-photo]');
+    const img = fig?.querySelector<HTMLImageElement>(':scope > img');
+    if (fig && img) {
+      const p = pickPhoto();
+      const dir = `${import.meta.env.BASE_URL.replace(/\/?$/, '/')}images/place/${p.slug}`;
+      img.srcset = `${dir}-960.webp 960w, ${dir}-1600.webp 1600w, ${dir}-2240.webp 2240w`;
+      img.sizes = '(max-width: 1160px) 100vw, 1120px';
+      img.src = `${dir}-1600.webp`;
+      img.alt = JSON.parse(fig.dataset.alts || '{}')[p.alt] ?? '';
+      const cap = fig.querySelector('figcaption')!;
+      const a = (href: string, text: string) => {
+        const l = document.createElement('a');
+        l.href = href; l.target = '_blank'; l.rel = 'noopener'; l.textContent = text;
+        return l;
+      };
+      cap.append(a(p.page, p.by), ', ', a(p.licUrl, p.lic));
+    }
+  }
+
   import { initWidgets } from '../../lib/dashboard';
   initWidgets();
 </script>

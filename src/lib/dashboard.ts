@@ -26,6 +26,7 @@ import { fetchQuakes, intensityLabel } from './quakes';
 import { lineChart, barChart, chartMessage } from './chart';
 import { wmoIcon, wmoLabel } from './wmo';
 import { moonInfo, moonDiscPath } from './moon';
+import { sunInfo, sunAltitude, jstDayStart } from './sun';
 
 function widget(name: string): HTMLElement | null {
   return document.querySelector<HTMLElement>(`[data-widget="${name}"]`);
@@ -771,6 +772,82 @@ async function initStations(lang: Lang, t: (k: UIKey) => string): Promise<void> 
   }
 }
 
+/* ---- sun ----------------------------------------------------------------- */
+
+function initSun(lang: Lang, t: (k: UIKey) => string): void {
+  const host = widget('sun');
+  if (!host) return;
+  const now = new Date();
+  const s = sunInfo(now);
+  host.textContent = '';
+
+  const dur = (ms: number) => {
+    const m = Math.round(Math.abs(ms) / 60000);
+    return t('sun.hm').replace('{h}', String(Math.floor(m / 60))).replace('{m}', String(m % 60));
+  };
+
+  // The sun's height through the whole JST day: above the line is daylight.
+  // "Now" is always marked, also at night when the sun is below the horizon.
+  const NS_SVG = 'http://www.w3.org/2000/svg';
+  const W = 300, H = 110, top = 14, hor = 70, padX = 6;
+  const svg = document.createElementNS(NS_SVG, 'svg');
+  svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  svg.setAttribute('class', 'sun-arc');
+  svg.setAttribute('aria-hidden', 'true');
+  const el = (name: string, attrs: Record<string, string | number>, text?: string) => {
+    const e = document.createElementNS(NS_SVG, name);
+    for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, String(v));
+    if (text) e.textContent = text;
+    svg.appendChild(e);
+    return e;
+  };
+  const start = jstDayStart(now).getTime();
+  const DAY = 86400000;
+  const scale = (hor - top) / 80; // px per degree (max ~78° in June)
+  const X = (t: number) => padX + ((t - start) / DAY) * (W - 2 * padX);
+  const Y = (alt: number) => Math.min(H - 22, hor - alt * scale);
+  let d = '';
+  for (let i = 0; i <= 96; i++) {
+    const tt = start + (i * DAY) / 96;
+    d += `${i ? 'L' : 'M'}${X(tt).toFixed(1)},${Y(sunAltitude(new Date(tt))).toFixed(1)}`;
+  }
+  el('rect', { x: 0, y: hor, width: W, height: H - hor - 18, class: 'sun-night' });
+  el('path', { d, class: 'sun-path' });
+  el('line', { x1: 0, y1: hor, x2: W, y2: hor, class: 'sun-horizon' });
+  for (const h of [0, 6, 12, 18, 24]) {
+    el('text', { x: X(start + h * 3600000), y: H - 4, class: 'sun-tick', 'text-anchor': h === 0 ? 'start' : h === 24 ? 'end' : 'middle' }, `${h}:00`);
+  }
+  const nx = X(now.getTime()), ny = Y(s.altitude);
+  el('line', { x1: nx, y1: top - 8, x2: nx, y2: H - 18, class: 'sun-now-line' });
+  el('circle', { cx: nx, cy: ny, r: 7, class: s.altitude > -0.833 ? 'sun-dot' : 'sun-dot below' });
+  el('text', { x: Math.min(W - 30, Math.max(30, nx)), y: top - 2, class: 'sun-now', 'text-anchor': 'middle' }, `${t('sun.now')} ${fmtTime(now, lang)}`);
+  host.appendChild(svg);
+
+  const head = make('div', 'sun-head');
+  head.appendChild(make('div', 'moon-name', `${t('sun.dayLength')} ${dur(s.dayLength)}`));
+  if (Math.abs(s.change) >= 30000) {
+    const key = s.change > 0 ? 'sun.longer' : 'sun.shorter';
+    head.appendChild(make('div', 'aqi-scale', t(key as UIKey).replace('{d}', dur(s.change))));
+  }
+  host.appendChild(head);
+
+  const stats = make('div', 'stat-row');
+  const stat = (label: string, d: Date | null) => {
+    const x = make('div', 'stat');
+    x.appendChild(make('div', 'label', label));
+    x.appendChild(make('div', 'value', d ? fmtTime(d, lang) : '—'));
+    stats.appendChild(x);
+  };
+  stat(t('sun.rise'), s.rise);
+  stat(t('sun.set'), s.set);
+  stat(t('sun.dawn'), s.dawn);
+  stat(t('sun.dusk'), s.dusk);
+  stat(t('sun.noon'), s.noon);
+  host.appendChild(stats);
+
+  host.appendChild(make('p', 'card-note', t('sun.note')));
+}
+
 /* ---- moon ---------------------------------------------------------------- */
 
 function initMoon(lang: Lang, t: (k: UIKey) => string): void {
@@ -1003,6 +1080,7 @@ export function initWidgets(): void {
   void initAir(lang, t);
   void initHeat(lang, t);
   void initStations(lang, t);
+  initSun(lang, t);
   initMoon(lang, t);
   void initAirStation(lang, t);
   void initPollen(lang, t);

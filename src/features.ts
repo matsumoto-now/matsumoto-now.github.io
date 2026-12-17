@@ -30,6 +30,7 @@ export const features = {
   // spans 610 m downtown to 1,510 m at Kamikochi, so one number cannot speak
   // for the whole city.
   stationMap: true,
+  sun: true, // sunrise/sunset & twilight — computed locally, no data source
   moon: true, // moon phase & rise/set — computed locally, no data source
   // Soramame measured station values — OFF until Nagano Prefecture (station
   // operator) confirms republication; the Soramame API manual asks to inquire
