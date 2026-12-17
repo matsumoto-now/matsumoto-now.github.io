@@ -676,6 +676,12 @@ export const warnings: Record<string, string> = {
   "06": "Alerta de nevadas intensas",
   "07": "Alerta de oleaje fuerte",
   "08": "Alerta de marejada ciclónica",
+  "09": "Aviso de deslizamientos",
+  "29": "Advertencia de deslizamientos",
+  "39": "Aviso de emergencia por deslizamientos",
+  "43": "Aviso de peligro por lluvias intensas",
+  "48": "Aviso de peligro por marejada ciclónica",
+  "49": "Aviso de peligro por deslizamientos",
 };
 
 /** Compass directions, index 0 = calm, 1–16 = NNE…N. */

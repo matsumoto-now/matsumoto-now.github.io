@@ -676,6 +676,12 @@ export const warnings: Record<string, string> = {
   "06": "Alerte fortes chutes de neige",
   "07": "Alerte fortes vagues",
   "08": "Alerte onde de tempête",
+  "09": "Alerte glissements de terrain",
+  "29": "Avis glissements de terrain",
+  "39": "Alerte d’urgence glissements de terrain",
+  "43": "Alerte danger pluies torrentielles",
+  "48": "Alerte danger onde de tempête",
+  "49": "Alerte danger glissements de terrain",
 };
 
 /** Compass directions, index 0 = calm, 1–16 = NNE…N. */

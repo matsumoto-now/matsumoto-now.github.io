@@ -676,6 +676,12 @@ export const warnings: Record<string, string> = {
   "06": "Allerta forti nevicate",
   "07": "Allerta onde alte",
   "08": "Allerta mareggiata",
+  "09": "Allerta frane",
+  "29": "Avviso frane",
+  "39": "Allerta di emergenza frane",
+  "43": "Allerta pericolo piogge intense",
+  "48": "Allerta pericolo mareggiata",
+  "49": "Allerta pericolo frane",
 };
 
 /** Compass directions, index 0 = calm, 1–16 = NNE…N. */

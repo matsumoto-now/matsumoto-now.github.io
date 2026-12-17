@@ -676,6 +676,12 @@ export const warnings: Record<string, string> = {
   "06": "Farevarsel: kraftig snøfall",
   "07": "Farevarsel: høye bølger",
   "08": "Farevarsel: stormflo",
+  "09": "Jordskredvarsel",
+  "29": "Jordskred-råd",
+  "39": "Ekstremvarsel jordskred",
+  "43": "Farevarsel styrtregn",
+  "48": "Farevarsel stormflo",
+  "49": "Farevarsel jordskred",
 };
 
 /** Compass directions, index 0 = calm, 1–16 = NNE…N. */

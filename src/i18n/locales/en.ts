@@ -676,6 +676,12 @@ export const warnings: Record<string, string> = {
   "06": "Heavy snow warning",
   "07": "High wave warning",
   "08": "Storm surge warning",
+  "09": "Landslide warning",
+  "29": "Landslide advisory",
+  "39": "Landslide emergency warning",
+  "43": "Heavy rain danger warning",
+  "48": "Storm surge danger warning",
+  "49": "Landslide danger warning",
 };
 
 /** Compass directions, index 0 = calm, 1–16 = NNE…N. */

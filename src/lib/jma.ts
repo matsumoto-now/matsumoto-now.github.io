@@ -105,6 +105,7 @@ const WARN_LEVELS: Record<string, WarnLevel> = {
   '06': 'warning',
   '07': 'warning',
   '08': 'warning',
+  '09': 'warning', // landslide (2026 system)
   '10': 'advisory',
   '12': 'advisory',
   '13': 'advisory',
@@ -121,12 +122,18 @@ const WARN_LEVELS: Record<string, WarnLevel> = {
   '24': 'advisory',
   '25': 'advisory',
   '26': 'advisory',
+  '29': 'advisory', // landslide (2026 system)
   '32': 'emergency',
   '33': 'emergency',
   '35': 'emergency',
   '36': 'emergency',
   '37': 'emergency',
   '38': 'emergency',
+  '39': 'emergency',
+  // Level-4 "danger warnings" (危険警報, 2026 system): evacuate — shown as red.
+  '43': 'emergency',
+  '48': 'emergency',
+  '49': 'emergency',
 };
 
 export interface WarningsResult {
@@ -134,29 +141,37 @@ export interface WarningsResult {
   active: ActiveWarning[];
 }
 
-interface WarningJson {
+/** Since 29 May 2026 JMA publishes warnings under the new system ("r8") as an
+ *  array of bulletins, one per hazard stream (VPWW55, 56, …). Each bulletin
+ *  carries the current state of its own stream, so all of them are merged.
+ *  The old feed (warning/data/warning/…) stopped updating on 28 May 2026. */
+interface R8Bulletin {
   reportDatetime: string;
-  areaTypes?: { areas?: { code: string; warnings?: { code?: string; status?: string }[] }[] }[];
+  warning?: { class20Items?: { areaCode: string; kinds?: { code?: string; status?: string }[] }[] };
 }
 
+const INACTIVE = new Set(['解除', '発表警報・注意報はなし']);
+
 export async function fetchWarnings(): Promise<WarningsResult> {
-  const res = await fetch(`${BOSAI}/warning/data/warning/200000.json`, { cache: 'no-store' });
+  const res = await fetch(`${BOSAI}/warning/data/r8/200000.json`, { cache: 'no-store' });
   if (!res.ok) throw new Error(`warning ${res.status}`);
-  const data: WarningJson = await res.json();
+  const data: R8Bulletin[] = await res.json();
+  if (!Array.isArray(data) || data.length === 0) throw new Error('warning: empty');
 
   const found = new Map<string, ActiveWarning>();
-  for (const areaType of data.areaTypes ?? []) {
-    for (const area of areaType.areas ?? []) {
-      if (!MATSUMOTO_AREAS.includes(area.code)) continue;
-      for (const w of area.warnings ?? []) {
-        const code = w.code;
-        if (!code || code === '00' || w.status === '解除') continue;
-        found.set(code, { code, level: WARN_LEVELS[code] ?? 'advisory' });
+  let latest = 0;
+  for (const bulletin of data) {
+    latest = Math.max(latest, new Date(bulletin.reportDatetime).getTime());
+    for (const area of bulletin.warning?.class20Items ?? []) {
+      if (!MATSUMOTO_AREAS.includes(area.areaCode)) continue;
+      for (const k of area.kinds ?? []) {
+        if (!k.code || !k.status || INACTIVE.has(k.status)) continue;
+        found.set(k.code, { code: k.code, level: WARN_LEVELS[k.code] ?? 'advisory' });
       }
     }
   }
 
   const order: Record<WarnLevel, number> = { emergency: 0, warning: 1, advisory: 2 };
   const active = [...found.values()].sort((a, b) => order[a.level] - order[b.level]);
-  return { reportTime: new Date(data.reportDatetime), active };
+  return { reportTime: new Date(latest), active };
 }

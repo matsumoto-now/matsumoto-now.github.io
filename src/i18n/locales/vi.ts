@@ -676,6 +676,12 @@ export const warnings: Record<string, string> = {
   "06": "Cảnh báo tuyết rơi dày",
   "07": "Cảnh báo sóng lớn",
   "08": "Cảnh báo nước dâng do bão",
+  "09": "Cảnh báo sạt lở đất",
+  "29": "Khuyến cáo sạt lở đất",
+  "39": "Cảnh báo khẩn cấp sạt lở đất",
+  "43": "Cảnh báo nguy hiểm mưa lớn",
+  "48": "Cảnh báo nguy hiểm nước dâng do bão",
+  "49": "Cảnh báo nguy hiểm sạt lở đất",
 };
 
 /** Compass directions, index 0 = calm, 1–16 = NNE…N. */

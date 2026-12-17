@@ -676,6 +676,12 @@ export const warnings: Record<string, string> = {
   "06": "Babala sa malakas na pag-ulan ng niyebe",
   "07": "Babala sa malalaking alon",
   "08": "Babala sa storm surge",
+  "09": "Babala sa landslide",
+  "29": "Abiso sa landslide",
+  "39": "Emergency na babala sa landslide",
+  "43": "Babala sa panganib ng malakas na ulan",
+  "48": "Babala sa panganib ng storm surge",
+  "49": "Babala sa panganib ng landslide",
 };
 
 /** Compass directions, index 0 = calm, 1–16 = NNE…N. */

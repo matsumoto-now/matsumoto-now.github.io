@@ -676,6 +676,12 @@ export const warnings: Record<string, string> = {
   "06": "Starkschneefall-Warnung",
   "07": "Wellengang-Warnung",
   "08": "Sturmflut-Warnung",
+  "09": "Erdrutschwarnung",
+  "29": "Erdrutsch-Hinweis",
+  "39": "Erdrutsch-Unwetterwarnung (extrem)",
+  "43": "Starkregen-Gefahrenwarnung",
+  "48": "Sturmflut-Gefahrenwarnung",
+  "49": "Erdrutsch-Gefahrenwarnung",
 };
 
 /** Compass directions, index 0 = calm, 1–16 = NNE…N. */
