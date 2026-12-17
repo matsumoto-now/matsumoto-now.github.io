@@ -172,15 +172,13 @@ const t = useTranslations(lang);
 
     <h2 class="group-title col-12" id="more">{t('wx.groupMore')}</h2>
 
+
     {
-      features.stationMap && (
-        <section class="card col-8">
-          <div class="card-head">
-            <h3>{t('stations.title')}</h3>
-            <span class="updated" data-stations-updated />
-          </div>
-          <p class="card-sub">{t('stations.subtitle')}</p>
-          <div data-widget="stations">
+      features.sun && (
+        <section class="card col-6">
+          <h3>{t('sun.title')}</h3>
+          <p class="card-sub">{t('sun.subtitle')}</p>
+          <div data-widget="sun">
             <p class="placeholder">{t('common.loading')}</p>
           </div>
         </section>
@@ -189,10 +187,25 @@ const t = useTranslations(lang);
 
     {
       features.moon && (
-        <section class="card col-4">
+        <section class="card col-6">
           <h3>{t('moon.title')}</h3>
           <p class="card-sub">{t('moon.subtitle')}</p>
           <div data-widget="moon">
+            <p class="placeholder">{t('common.loading')}</p>
+          </div>
+        </section>
+      )
+    }
+
+    {
+      features.stationMap && (
+        <section class="card col-12">
+          <div class="card-head">
+            <h3>{t('stations.title')}</h3>
+            <span class="updated" data-stations-updated />
+          </div>
+          <p class="card-sub">{t('stations.subtitle')}</p>
+          <div data-widget="stations">
             <p class="placeholder">{t('common.loading')}</p>
           </div>
         </section>

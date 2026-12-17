@@ -40,6 +40,24 @@ const items = [
 const primary = new Set(['dashboard', 'alerts', 'shelters', 'medical']);
 const isPrimary = (id: string) => primary.has(id) || id === active;
 
+
+// Pictograms beside each destination: readers who don't read the current
+// language well (tourists, new residents) can still find shelters or medical help.
+const icons: Record<string, string> = {
+  dashboard: 'M12 3v2M12 19v2M3 12h2M19 12h2M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z',
+  weather: 'M7 18h10a4 4 0 0 0 0-8 6 6 0 0 0-11.6 1.5A3.3 3.3 0 0 0 7 18z',
+  earthquakes: 'M2 12h4l2-6 4 12 3-9 2 3h5',
+  alerts: 'M12 4 2.5 20h19L12 4zM12 10v4M12 17v.5',
+  buses: 'M6 4h12a2 2 0 0 1 2 2v10H4V6a2 2 0 0 1 2-2zM4 11h16M7 16v3M17 16v3M8 13.5h.5M15.5 13.5h.5',
+  shelters: 'M3 11 12 4l9 7M5 10v10h14V10M10 20v-5h4v5',
+  medical: 'M10 4h4v6h6v4h-6v6h-4v-6H4v-4h6z',
+  safety: 'M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6l-7-3z',
+  fire: 'M12 3c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5.3 2 1.3 3 2.5 3-1-3 .5-6.5.5-9.5z',
+  garbage: 'M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6',
+  resources: 'M5 4h10l4 4v12H5zM14 4v5h5M8 13h8M8 16h8',
+  about: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 11v6M12 7.5v.5',
+};
+
 const activeItem = items.find((i) => i.id === active);
 const activePath = activeItem?.path ?? '';
 ---
@@ -49,9 +67,10 @@ const activePath = activeItem?.path ?? '';
     <div class="bar">
       <a class="brand" href={localePath(lang)}>
         <svg class="logo" viewBox="0 0 32 32" aria-hidden="true">
-          <rect x="1" y="1" width="30" height="30" rx="8" fill="var(--accent)"></rect>
-          <path d="M5 24 L12 10 L16 17 L19 12 L27 24 Z" fill="#fff" opacity="0.92"></path>
-          <circle cx="23" cy="8.5" r="2.6" fill="#fff" opacity="0.85"></circle>
+          <rect x="1" y="1" width="30" height="30" rx="8" fill="#142538" stroke="rgba(255,255,255,.22)"></rect>
+          <path d="M6 28l2-4h16l2 4z" fill="#56657a"></path>
+          <path d="M10 19.5h12V24H10zM12 13.5h8v4h-8zM13.5 8.5h5V12h-5z" fill="#060c13"></path><path d="M6.5 20q2-2 3.5-2.5h12q1.5.5 3.5 2.5zM9 14q2-2 3-2.2h8q1 .2 3 2.2zM11 9q1.8-1.2 3-3.2h4q1.2 2 3 3.2z" fill="#c3ccd8"></path>
+          <path d="M10 17.5h12v1H10zM12 12h8v.8h-8z" fill="#e8edf2"></path>
         </svg>
         <span>
           {t('site.name')}
@@ -85,6 +104,7 @@ const activePath = activeItem?.path ?? '';
             class={isPrimary(item.id) ? undefined : 'nav-secondary'}
             aria-current={item.id === active ? 'page' : undefined}
           >
+            <svg class="nav-ico" viewBox="0 0 24 24" aria-hidden="true"><path d={icons[item.id]}></path></svg>
             {item.label}
           </a>
         ))
@@ -95,12 +115,25 @@ const activePath = activeItem?.path ?? '';
           {
             items
               .filter((item) => !isPrimary(item.id))
-              .map((item) => <a href={localePath(lang, item.path)}>{item.label}</a>)
+              .map((item) => <a href={localePath(lang, item.path)}><svg class="nav-ico" viewBox="0 0 24 24" aria-hidden="true"><path d={icons[item.id]}></path></svg>{item.label}</a>)
           }
         </div>
       </details>
     </nav>
   </div>
+  <svg class="castle" viewBox="0 0 120 96" aria-hidden="true">
+    <!-- Matsumoto Castle: five-tier black keep, small Inui keep linked on the left,
+         moon-viewing turret with its red railing on the right, on stone walls -->
+    <path class="stone" d="M10 96l4-12h24l3 6h7l3-12h46l3 8h18l2 10z"></path>
+    <path class="black" d="M18 75h18v9H18zM36 73h14v7H36zM50 70h40v8H50zM20 63h14v5H20zM54 55h32v7H54zM22 53h10v3H22zM57 43h26v5H57zM60 31h20v5H60zM62 21h16v4H62zM93 81h21v7H93z"></path>
+    <path class="white" d="M18 72h18v3H18zM36 70h14v3H36zM50 66h40v4H50zM20 60h14v3H20zM54 52h32v3H54zM22 50h10v3H22zM57 40h26v3H57zM60 29h20v2H60zM62 18h16v3H62z"></path>
+    <path class="roof" d="M14 72q3-3 6-4h14q3 1 6 4zM33 70q2-2 4-3h12l2 3zM45 66q4-3 9-4h32q5 1 9 4zM17 60q2-3 5-4h10q3 1 5 4zM50 52q4-3 7-4h26q3 1 7 4zM64 48l6-5 6 5zM19 50q3-3 5-6h6q2 3 5 6zM53 40q4-3 7-4h20q3 1 7 4zM56 29q3-3 6-4h16q3 1 6 4zM58 18q4-2 6-6h12q2 4 6 6zM89 78q3-2 5-3h18q3 1 5 3z"></path>
+    <path class="rail" d="M93 79h21v2H93z"></path>
+  </svg>
+  <svg class="ridge" viewBox="0 0 1200 36" preserveAspectRatio="none" aria-hidden="true">
+    <path class="far" d="M0 36V22l70-8 60 6 90-16 70 12 55-6 80 14 95-20 60 10 70-4 85 14 70-12 90 8 75-10 80 12 60-6 90 10V36Z"></path>
+    <path class="near" d="M0 36V30l120-6 110 5 140-9 120 8 160-6 130 7 150-8 120 6 150-4V36Z"></path>
+  </svg>
 </header>
 
 <script>
