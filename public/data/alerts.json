@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-16T23:30:48.750Z",
+  "fetched": "2026-12-17T04:53:19.268Z",
   "items": [
     {
       "source": "important",
@@ -32,6 +32,14 @@
       "date": "2026-12-15T06:00:00.000Z",
       "titleEn": "Notice Regarding Measures to Prevent the Spread of Measles",
       "titleFr": "Avis concernant la prévention de la propagation de la rougeole"
+    },
+    {
+      "source": "news",
+      "title": "ＤＶ（配偶者等からの暴力）のための相談窓口",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/226/67632.html",
+      "date": "2026-12-16T15:00:00.000Z",
+      "titleEn": "Counseling Services for Domestic Violence (Violence by a Spouse or Partner)",
+      "titleFr": "Service d'aide aux victimes de violences conjugales (violences exercées par le conjoint ou un proche)"
     },
     {
       "source": "news",
@@ -72,6 +80,14 @@
       "date": "2026-12-15T23:30:00.000Z",
       "titleEn": "We are soliciting comments on the Draft Matsumoto City Comprehensive Management Plan for Public Facilities (Public Comment Period)",
       "titleFr": "Appel à commentaires sur le projet de plan global de gestion des équipements publics de la ville de Matsumoto (consultation publique)"
+    },
+    {
+      "source": "news",
+      "title": "第37回松本市景観賞　受賞作品",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/81/220732.html",
+      "date": "2026-12-15T15:00:00.000Z",
+      "titleEn": "Winners of the 37th Matsumoto City Landscape Award",
+      "titleFr": "Œuvres lauréates du 37e Prix du paysage de la ville de Matsumoto"
     },
     {
       "source": "news",
@@ -128,22 +144,6 @@
       "date": "2026-12-14T15:00:00.000Z",
       "titleEn": "We're hosting a Market Open House",
       "titleFr": "Nous organisons une journée portes ouvertes au marché"
-    },
-    {
-      "source": "news",
-      "title": "【追加募集】令和8年度松本市会計年度任用職員を募集します",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/4/198161.html",
-      "date": "2026-12-14T08:00:00.000Z",
-      "titleEn": "[Additional Recruitment] We are recruiting staff for fiscal year Reiwa 8 in Matsumoto City",
-      "titleFr": "[Recrutement supplémentaire] Recrutement d'agents contractuels pour l'exercice budgétaire de l'année Reiwa 8 de la ville de Matsumoto"
-    },
-    {
-      "source": "news",
-      "title": "市民課 休日窓口のご案内",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/50/2949.html",
-      "date": "2026-12-11T15:00:00.000Z",
-      "titleEn": "Citizens' Affairs Division: Information on Holiday Services",
-      "titleFr": "Service des affaires civiles – Informations sur les guichets ouverts les jours fériés"
     },
     {
       "source": "anshin",
