@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-18T00:54:32.681Z",
+  "fetched": "2026-12-18T06:17:01.942Z",
   "items": [
     {
       "source": "important",
@@ -8,6 +8,14 @@
       "date": "2026-12-15T06:00:00.000Z",
       "titleEn": "Notice Regarding Measures to Prevent the Spread of Measles",
       "titleFr": "Avis concernant la prévention de la propagation de la rougeole"
+    },
+    {
+      "source": "important",
+      "title": "降雪への備えをお願いします",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/7/221795.html",
+      "date": "2026-12-18T02:00:00.000Z",
+      "titleEn": "Please be prepared for snowfall.",
+      "titleFr": "Veuillez vous préparer à la neige"
     },
     {
       "source": "important",
@@ -32,6 +40,14 @@
       "date": "2026-12-15T06:00:00.000Z",
       "titleEn": "Notice Regarding Measures to Prevent the Spread of Measles",
       "titleFr": "Avis concernant la prévention de la propagation de la rougeole"
+    },
+    {
+      "source": "news",
+      "title": "降雪への備えをお願いします",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/7/221795.html",
+      "date": "2026-12-18T02:00:00.000Z",
+      "titleEn": "Please be prepared for snowfall.",
+      "titleFr": "Veuillez vous préparer à la neige"
     },
     {
       "source": "news",
@@ -138,12 +154,12 @@
       "titleFr": "Informations sur le guichet d'aide aux citoyens du mois de janvier"
     },
     {
-      "source": "news",
-      "title": "司法書士オンライン相談のご案内",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/17/123829.html",
-      "date": "2026-12-15T00:00:00.000Z",
-      "titleEn": "Information on Online Consultations with Judicial Scriveners",
-      "titleFr": "Informations sur les consultations en ligne avec un notaire"
+      "source": "anshin",
+      "title": "降雪への備えをお願いします",
+      "link": "https://matsumoto-city.site2.ktaiwork.jp/?p=155",
+      "date": "2026-12-18T02:23:33.000Z",
+      "titleEn": "Please be prepared for snowfall.",
+      "titleFr": "Veuillez vous préparer à la neige"
     },
     {
       "source": "anshin",
@@ -216,14 +232,6 @@
       "date": "2026-06-01T08:21:34.000Z",
       "titleEn": "Please be on alert for Typhoon No. 6",
       "titleFr": "Soyez vigilants face au typhon n° 6"
-    },
-    {
-      "source": "anshin",
-      "title": "クマの目撃情報について",
-      "link": "https://matsumoto-city.site2.ktaiwork.jp/?p=135",
-      "date": "2026-05-21T23:14:34.000Z",
-      "titleEn": "Regarding Bear Sightings",
-      "titleFr": "À propos des signalements d'ours"
     }
   ]
 }
