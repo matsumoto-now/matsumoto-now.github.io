@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-18T06:17:01.942Z",
+  "fetched": "2026-12-18T13:11:33.159Z",
   "items": [
     {
       "source": "important",
@@ -64,6 +64,14 @@
       "date": "2026-12-17T15:00:00.000Z",
       "titleEn": "We are soliciting comments on the Draft 4th Matsumoto City Community Development Action Plan (Public Comment Period)",
       "titleFr": "Appel à commentaires sur le projet de 4e plan d'action pour le développement territorial de la ville de Matsumoto (consultation publique)"
+    },
+    {
+      "source": "news",
+      "title": "キッチンカー出店者を募集します。",
+      "link": "https://www.city.matsumoto.nagano.jp/soshiki/76/187244.html",
+      "date": "2026-12-17T15:00:00.000Z",
+      "titleEn": "We are looking for food truck vendors.",
+      "titleFr": "Nous recherchons des exploitants de food trucks."
     },
     {
       "source": "news",
@@ -144,14 +152,6 @@
       "date": "2026-12-15T08:15:00.000Z",
       "titleEn": "[Registration Closed] Availability and Application Form for Mid-January Reiwa 9 Enrollment",
       "titleFr": "[Inscriptions closes] Disponibilités et formulaire de demande d'inscription pour une entrée en cours de mois de janvier de l'année Reiwa 9"
-    },
-    {
-      "source": "news",
-      "title": "1月市民相談窓口のご案内",
-      "link": "https://www.city.matsumoto.nagano.jp/soshiki/17/95121.html",
-      "date": "2026-12-15T06:00:00.000Z",
-      "titleEn": "Information on the January Citizen Consultation Desk",
-      "titleFr": "Informations sur le guichet d'aide aux citoyens du mois de janvier"
     },
     {
       "source": "anshin",
