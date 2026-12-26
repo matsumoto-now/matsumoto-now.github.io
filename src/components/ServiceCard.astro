@@ -1,0 +1,67 @@
+---
+/** One errand, always in the same order: what it is, where, when, phone, what
+ *  to bring, good to know, official links, date checked. */
+import { useTranslations } from '../i18n/utils';
+import type { Lang } from '../i18n/ui';
+import CheckedNote from './CheckedNote.astro';
+
+export interface Place {
+  label?: string;
+  name: string;
+  address: string;
+  /** Defaults to searching for the name and address */
+  map?: string;
+  hours?: string[];
+  /** ja: the label is Japanese text whatever the page language */
+  tel?: { number: string; label?: string; ja?: true }[];
+}
+interface Props {
+  lang: Lang;
+  id: string;
+  title: string;
+  desc: string;
+  places?: Place[];
+  bring?: string;
+  cost?: string;
+  notes?: string[];
+  links: { href: string; text: string }[];
+  cross?: { href: string; text: string };
+  wide?: boolean;
+}
+
+const { lang, id, title, desc, places = [], bring, cost, notes = [], links, cross, wide } = Astro.props;
+const t = useTranslations(lang);
+const mapHref = (p: Place) =>
+  p.map ?? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${p.name} ${p.address}`)}`;
+---
+
+<section class:list={['card', 'svc-card', wide ? 'col-12' : 'col-6']} id={id} aria-labelledby={`${id}-h`}>
+  <h2 id={`${id}-h`}>{title}</h2>
+  <p class="card-sub">{desc}</p>
+  {places.map((p) => (
+    <>
+      {p.label && <h3 class="svc-place">{p.label}</h3>}
+      <dl class="svc-facts">
+        <dt>{t('svc.where')}</dt>
+        <dd><span lang="ja">{p.name}</span><br /><a href={mapHref(p)} target="_blank" rel="noopener"><span lang="ja">{p.address}</span></a></dd>
+        {p.hours && (<><dt>{t('svc.hours')}</dt><dd>{p.hours.map((h) => <div>{h}</div>)}</dd></>)}
+        {p.tel && (<><dt>{t('svc.phone')}</dt><dd>{p.tel.map((n) => (
+          <div><a href={`tel:${n.number.replaceAll('-', '')}`}>{n.number}</a>{n.label && <> — <span lang={n.ja && 'ja'}>{n.label}</span></>}</div>
+        ))}</dd></>)}
+      </dl>
+    </>
+  ))}
+  {(bring || cost || notes.length > 0) && (
+    <dl class="svc-facts">
+      {bring && (<><dt>{t('svc.bring')}</dt><dd>{bring}</dd></>)}
+      {cost && (<><dt>{t('svc.cost')}</dt><dd>{cost}</dd></>)}
+      {notes.length > 0 && (<><dt>{t('svc.note')}</dt><dd>{notes.map((n) => <div>{n}</div>)}</dd></>)}
+    </dl>
+  )}
+  <slot />
+  <ul class="svc-links">
+    {links.map((l) => <li><a href={l.href} target="_blank" rel="noopener">{l.text}</a></li>)}
+  </ul>
+  {cross && <p class="svc-cross"><a href={cross.href}>{cross.text}</a></p>}
+  <CheckedNote lang={lang} />
+</section>

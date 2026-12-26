@@ -1,0 +1,20 @@
+# build output
+dist/
+# generated types
+.astro/
+# dependencies
+node_modules/
+# logs
+npm-debug.log*
+# environment
+.env
+.env.*
+# macOS
+.DS_Store
+# Cloudflare
+.wrangler/
+# test output
+test-results/
+playwright-report/
+reports/
+.stryker-tmp/

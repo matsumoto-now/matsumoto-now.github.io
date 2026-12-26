@@ -1,0 +1,13 @@
+{
+ "fetched": "2026-12-26T11:01:22.893Z",
+ "season": false,
+ "source": "環境省 熱中症予防情報サイト",
+ "point": {
+  "code": "48361",
+  "name": "松本"
+ },
+ "current": null,
+ "observed": [],
+ "forecast": [],
+ "alert": null
+}

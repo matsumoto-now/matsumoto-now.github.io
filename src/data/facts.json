@@ -1,0 +1,474 @@
+{
+  "citizens": {
+    "fact": "City Hall: Citizens’ Division hours and phone",
+    "page": "city-hall",
+    "url": "https://www.city.matsumoto.nagano.jp/site/benricho/3331.html",
+    "values": {
+      "hours": "9:00-16:30",
+      "tel": "0263-33-9840"
+    },
+    "expect": [
+      "午前9時00分から午後4時30分",
+      "12月29日から1月3日",
+      "0263-33-9840"
+    ]
+  },
+  "switchboard": {
+    "fact": "City Hall: hours of the main number",
+    "page": "city-hall",
+    "url": "https://www.city.matsumoto.nagano.jp/soshiki/3/213817.html",
+    "values": {
+      "hours": "8:30-17:15",
+      "tel": "0263-34-3000"
+    },
+    "expect": [
+      "電話受付時間は、従来通り午前8時30分~午後5時15分",
+      "0263-34-3000"
+    ]
+  },
+  "saturday": {
+    "fact": "City Hall: 2nd Saturday opening",
+    "page": "city-hall",
+    "url": "https://www.city.matsumoto.nagano.jp/soshiki/50/2949.html",
+    "values": {
+      "hours": "9:00-15:00"
+    },
+    "expect": [
+      "午前9時から午後3時"
+    ]
+  },
+  "branches": {
+    "fact": "Branches: hours, closing days",
+    "page": "city-hall",
+    "url": "https://www.city.matsumoto.nagano.jp/site/benricho/4203.html",
+    "values": {
+      "hours": "9:00-16:30"
+    },
+    "expect": [
+      "午前9時~午後4時30分",
+      "12月29日~1月3日",
+      "内田出張所"
+    ]
+  },
+  "passport": {
+    "fact": "Passport: hours, phone, delay",
+    "page": "city-hall",
+    "url": "https://www.pref.nagano.lg.jp/kokusai/sangyo/kokusai/passport/annai/index.html",
+    "values": {
+      "monWedFri": "9:00-16:30",
+      "tueThu": "9:00-19:00",
+      "sundayMorning": "9:00-12:30",
+      "sundayAfternoon": "13:30-16:30",
+      "tel": "0263-40-1966",
+      "block": "1020",
+      "workingDays": 14,
+      "minutesBefore": 30
+    },
+    "expect": [
+      "0263-40-1966",
+      "島立1020",
+      "9時~16時30分",
+      "9時~19時",
+      "14日間(土日休日を除く)",
+      "日曜日が祝日の場合は交付(受取り)業務のみ",
+      "9時から12時30分",
+      "13時30分から16時30分",
+      "30分前まで"
+    ]
+  },
+  "passportOnline": {
+    "fact": "Passport: online applications suspended (when this disappears, remove hall.passportOutage from the page and the 13 locales)",
+    "page": "city-hall",
+    "url": "https://www.pref.nagano.lg.jp/kokusai/sangyo/kokusai/passport/annai/index.html",
+    "values": {},
+    "expect": [
+      "マイナポータルの一時停止"
+    ]
+  },
+  "licence": {
+    "fact": "Licence renewal: period, place, fees, documents",
+    "page": "city-hall",
+    "url": "https://www.pref.nagano.lg.jp/police/menkyo/koushin/annai/annai.html",
+    "values": {
+      "morning": "8:30-9:30",
+      "afternoon": "13:00-14:00",
+      "tel": "0263-54-2522",
+      "fee": "2850円",
+      "lecture": "500-1400円",
+      "stationMorning": "9:00-11:00",
+      "stationAfternoon": "13:00-16:00"
+    },
+    "expect": [
+      "直前の誕生日の前後1か月",
+      "(0263)54-2522",
+      "第2・4日曜日",
+      "8時30分~9時30分",
+      "免許証のみの場合2,850円",
+      "優良運転者講習受講の方500円",
+      "違反運転者講習受講の方1,400円",
+      "9時00分~11時00分",
+      "認知機能検査結果通知書",
+      "在留期間等が記載された住民票",
+      "13時00分~14時00分",
+      "13時00分~16時00分",
+      "優良運転者講習は、表に記載の運転免許取扱警察署・交番で受講できます"
+    ]
+  },
+  "carRegular": {
+    "fact": "Standard cars: phone and hours",
+    "page": "city-hall",
+    "url": "https://wwwtb.mlit.go.jp/hokushin/nagano/11.html",
+    "values": {
+      "morning": "8:45-11:45",
+      "afternoon": "13:00-16:00",
+      "tel": "050-5540-2043",
+      "block": "2-5-10"
+    },
+    "expect": [
+      "050-5540-2043",
+      "8:45~11:45",
+      "13:00~16:00",
+      "平田東2丁目5-10"
+    ]
+  },
+  "carKei": {
+    "fact": "Kei cars: address, phone, hours",
+    "page": "city-hall",
+    "url": "https://www.keikenkyo.or.jp/office/details.html?pdid=44",
+    "values": {
+      "morning": "8:45-11:45",
+      "afternoon": "13:00-16:00",
+      "tel": "050-3816-1855",
+      "block": "2-1-11"
+    },
+    "expect": [
+      "平田東二丁目1番11号",
+      "050-3816-1855",
+      "08:45~11:45",
+      "13:00~16:00"
+    ]
+  },
+  "plaza": {
+    "fact": "Multicultural Plaza: hours, phone, languages",
+    "page": "residents",
+    "url": "https://www.city.matsumoto.nagano.jp/soshiki/6/4162.html",
+    "values": {
+      "weekday": "9:30-18:00",
+      "thursday": "9:30-20:00",
+      "saturday": "9:30-17:00",
+      "tel": "0263-39-1106",
+      "block": "1-18-1",
+      "languages": 31
+    },
+    "expect": [
+      "0263-39-1106",
+      "午前9時30分~午後6時",
+      "木曜日は午前9時30分~午後8時",
+      "土曜日午前9時30分~午後5時",
+      "毎月第2・4水曜日",
+      "ポルトガル語・タイ語・中国語・英語",
+      "31言語",
+      "中央1-18-1"
+    ]
+  },
+  "moveIn": {
+    "fact": "Moving in: deadline and documents",
+    "page": "residents",
+    "url": "https://www.city.matsumoto.nagano.jp/site/benricho/3357.html",
+    "values": {
+      "days": 14
+    },
+    "expect": [
+      "14日以内",
+      "在留カードまたは特別永住者証明書",
+      "転出証明書は発行されません"
+    ]
+  },
+  "birth": {
+    "fact": "Birth: deadlines",
+    "page": "residents",
+    "url": "https://www.city.matsumoto.nagano.jp/site/kosodate/3340.html",
+    "values": {
+      "registerDays": 14,
+      "stayDays": 60,
+      "statusDays": 30,
+      "specialDays": 60
+    },
+    "expect": [
+      "14日以内",
+      "生まれた日から30日以内",
+      "生まれた日から60日以内",
+      "出生後60日を超えて"
+    ]
+  },
+  "immigrationOffice": {
+    "fact": "Immigration office in Nagano: address and phone",
+    "page": "residents",
+    "url": "https://www.city.matsumoto.nagano.jp/site/kosodate/3340.html",
+    "values": {
+      "tel": "026-232-3317",
+      "block": "1108"
+    },
+    "expect": [
+      "長野市旭町1108",
+      "026-232-3317"
+    ]
+  },
+  "immigration": {
+    "fact": "Immigration: hours and information centre",
+    "page": "residents",
+    "url": "https://www.moj.go.jp/isa/about/region/tokyo/index.html",
+    "values": {
+      "hours": "9:00-16:00",
+      "tel": "0570-013904"
+    },
+    "expect": [
+      "0570-013904",
+      "9時~16時"
+    ]
+  },
+  "extension": {
+    "fact": "Extension of stay: when to apply",
+    "page": "residents",
+    "url": "https://www.moj.go.jp/isa/applications/procedures/16-3.html",
+    "values": {
+      "months": 3,
+      "minStayMonths": 6
+    },
+    "expect": [
+      "在留期間の満了する3か月前から",
+      "6か月以上の在留期間"
+    ]
+  },
+  "myNumber": {
+    "fact": "My Number card after an extension",
+    "page": "residents",
+    "url": "https://www.city.matsumoto.nagano.jp/soshiki/50/3347.html",
+    "values": {
+      "months": 2
+    },
+    "expect": [
+      "マイナンバーカードの有効期間の延長ができます",
+      "「2か月間」"
+    ]
+  },
+  "conversion": {
+    "fact": "Licence conversion: conditions, fees, documents",
+    "page": "residents",
+    "url": "https://www.pref.nagano.lg.jp/police/menkyo/shiken/annai/nihonmenkyo.html",
+    "values": {
+      "months": 3,
+      "fee": "2500円",
+      "issueFee": "2350円"
+    },
+    "expect": [
+      "通算して3か月以上",
+      "普通免許2,500円",
+      "免許証のみの場合2,350円",
+      "たて3センチメートル",
+      "国際運転免許証"
+    ]
+  },
+  "conversionCentre": {
+    "fact": "Licence conversion: phone of the Shiojiri centre",
+    "page": "residents",
+    "url": "https://www.pref.nagano.lg.jp/police/menkyo/shiken/annai/kirikaeenglish.html",
+    "values": {
+      "tel": "0263-54-2582"
+    },
+    "expect": [
+      "0263-54-2582"
+    ]
+  },
+  "conversionRules": {
+    "fact": "Licence conversion: stricter checks since October 2025",
+    "page": "residents",
+    "url": "https://www.pref.nagano.lg.jp/police/menkyo/shiken/gaimenkirikae.html",
+    "values": {},
+    "expect": [
+      "令和7年10月1日から"
+    ]
+  },
+  "nightClinic": {
+    "fact": "Night emergency clinic: hours, phone, address, no injuries",
+    "page": "medical",
+    "url": "https://www.city.matsumoto.nagano.jp/site/benricho/1744.html",
+    "values": {
+      "hours": "19:00-22:00",
+      "tel": "0263-38-0622",
+      "block": "2-5-22"
+    },
+    "expect": [
+      "年中無休",
+      "午後7時から午後10時まで",
+      "0263-38-0622",
+      "城西2丁目5番22号",
+      "けが・やけどなどの外科的疾患の診療はできません"
+    ]
+  },
+  "adultLine": {
+    "fact": "#7119: hours, second number",
+    "page": "medical",
+    "url": "https://www.pref.nagano.lg.jp/iryo/nagano7119.html",
+    "values": {
+      "from": "19:00",
+      "to": "8:00",
+      "tel": "026-231-3021"
+    },
+    "expect": [
+      "#7119",
+      "19時から翌8時まで",
+      "8時から翌8時まで",
+      "026-231-3021"
+    ]
+  },
+  "childLine": {
+    "fact": "#8000: hours, second number",
+    "page": "medical",
+    "url": "https://www.pref.nagano.lg.jp/shippei-kansen/sodan/shonikyukyu.html",
+    "values": {
+      "from": "19:00",
+      "to": "8:00",
+      "tel": "026-235-1818"
+    },
+    "expect": [
+      "#8000",
+      "19時~翌朝8時",
+      "8時~翌朝8時",
+      "026-235-1818"
+    ]
+  },
+  "dutyList": {
+    "fact": "Duty doctors: time the list is published",
+    "page": "medical",
+    "url": "https://www.matsu-med.or.jp/firstaid/",
+    "values": {
+      "published": "9:00"
+    },
+    "expect": [
+      "当番医は午前9時に更新いたします"
+    ]
+  },
+  "dutyDoctors": {
+    "fact": "Duty doctors: Sunday and holiday hours",
+    "page": "medical",
+    "url": "https://www.matsu-med.or.jp/firstaid/monthlist.php",
+    "values": {
+      "hours": "9:00-17:00"
+    },
+    "expect": [
+      "小児科・内科9:00~17:00"
+    ]
+  },
+  "policeAdvice": {
+    "fact": "Police advice line #9110: hours",
+    "page": "safety",
+    "url": "https://www.pref.nagano.lg.jp/police/soudan/seian/9110.html",
+    "values": {
+      "hours": "8:30-17:15"
+    },
+    "expect": [
+      "#9110",
+      "8時30分から17時15分まで"
+    ]
+  },
+  "policeAdvicePhone": {
+    "fact": "Police advice line: second number",
+    "page": "safety",
+    "url": "https://www.pref.nagano.lg.jp/police/soudan/list.html",
+    "values": {
+      "tel": "026-233-9110"
+    },
+    "expect": [
+      "026-233-9110"
+    ]
+  },
+  "policeStation": {
+    "fact": "Matsumoto Police Station: address, phone",
+    "page": "safety",
+    "url": "https://www.pref.nagano.lg.jp/police/keisatsusho/matsumoto.html",
+    "values": {
+      "tel": "0263-25-0110",
+      "block": "3-11-8"
+    },
+    "expect": [
+      "渚3-11-8",
+      "0263-25-0110"
+    ]
+  },
+  "fireBureau": {
+    "fact": "Fire bureau: address, phone",
+    "page": "fire",
+    "url": "https://www.m-kouiki119.jp/mrfb/shozaichi/",
+    "values": {
+      "tel": "0263-25-0119",
+      "block": "1-7-12"
+    },
+    "expect": [
+      "渚1-7-12",
+      "(0263)25-0119"
+    ]
+  },
+  "collection": {
+    "fact": "Garbage: when to put it out (district calendar PDF)",
+    "page": "garbage",
+    "url": "https://www.city.matsumoto.nagano.jp/uploaded/attachment/124182.pdf",
+    "values": {
+      "from": "7:00",
+      "to": "8:15"
+    },
+    "expect": [
+      "午前7:00~午前8:15まで"
+    ]
+  },
+  "cleanCentre": {
+    "fact": "Clean Center: hours, fee",
+    "page": "garbage",
+    "url": "https://www.matsukuri.or.jp/facility/matsumoto/bring/",
+    "values": {
+      "weekday": "8:30-16:30",
+      "saturday": "8:30-12:00",
+      "fee": "150円"
+    },
+    "expect": [
+      "午前8時30分~午後4時30分",
+      "午前8時30分~12時",
+      "150円"
+    ]
+  },
+  "recycling": {
+    "fact": "Bringing waste in: address, phones, fees",
+    "page": "garbage",
+    "url": "https://www.city.matsumoto.nagano.jp/soshiki/53/2826.html",
+    "values": {
+      "tel": "0263-40-0018",
+      "cleanCentreTel": "0263-47-2079",
+      "landfill": "110円",
+      "paper": "31円",
+      "furniture": "470-940円",
+      "block": "7576-1"
+    },
+    "expect": [
+      "0263-40-0018",
+      "0263-47-2079",
+      "110円",
+      "31円",
+      "470円",
+      "940円",
+      "島内7576番地1"
+    ]
+  },
+  "bulky": {
+    "fact": "Bulky waste: time, phone",
+    "page": "garbage",
+    "url": "https://www.city.matsumoto.nagano.jp/soshiki/53/2854.html",
+    "values": {
+      "by": "8:30",
+      "tel": "0263-47-1096"
+    },
+    "expect": [
+      "朝8時30分まで",
+      "0263-47-1096"
+    ]
+  }
+}

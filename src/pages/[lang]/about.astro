@@ -1,0 +1,121 @@
+---
+import Base from '../../layouts/Base.astro';
+import { useTranslations, langParams, asLang } from '../../i18n/utils';
+import type { UIKey } from '../../i18n/ui';
+import { features } from '../../features';
+
+export function getStaticPaths() {
+  return langParams;
+}
+
+const lang = asLang(Astro.params.lang);
+const t = useTranslations(lang);
+
+// Bump this when the terms text itself changes — it is the date shown to
+// readers, not the build date, which would otherwise move on every deploy and
+// imply the terms had been revised when they had not.
+const TERMS_REVISED = new Date('2026-12-25T00:00:00+09:00');
+const termsDate = TERMS_REVISED.toLocaleDateString(lang, {
+  year: 'numeric',
+  month: 'long',
+  day: 'numeric',
+  timeZone: 'Asia/Tokyo',
+});
+
+const termsSections = [
+  'warranty',
+  'emergency',
+  'responsibility',
+  'unofficial',
+  'data',
+  'privacy',
+  'changes',
+] as const;
+
+// The table content lives in the locale dictionaries (src.<slug>.name/what/license).
+const sources: { slug: string; url: string }[] = [
+  { slug: 'jma', url: 'https://www.jma.go.jp/' },
+  { slug: 'om', url: 'https://open-meteo.com/' },
+  ...(features.pollen ? [{ slug: 'pollen', url: 'https://wxtech.weathernews.com/' }] : []),
+  { slug: 'p2p', url: 'https://www.p2pquake.net/' },
+  ...(features.alertsPage ? [{ slug: 'city', url: 'https://www.city.matsumoto.nagano.jp/' }] : []),
+  { slug: 'crime', url: 'https://www.pref.nagano.lg.jp/police/toukei/hanzai/opendata.html' },
+  // Gated on fireLiveData, not firePage: with the scraped feeds off we only link
+  // to the bureau, so crediting them as a data source would be inaccurate.
+  ...(features.fireLiveData ? [{ slug: 'fire', url: 'https://www.m-kouiki119.jp/' }] : []),
+  ...(features.heatIndex ? [{ slug: 'heat', url: 'https://www.wbgt.env.go.jp/' }] : []),
+  ...(features.garbagePage
+    ? [{ slug: 'garbage', url: 'https://www.city.matsumoto.nagano.jp/soshiki/53/104597.html' }]
+    : []),
+  { slug: 'gtfs', url: 'https://gtfs-data.jp/' },
+  { slug: 'shelter', url: 'https://www.gsi.go.jp/bousaichiri/hinanbasho.html' },
+  { slug: 'aed', url: 'https://www.city.matsumoto.nagano.jp/soshiki/5/4172.html' },
+  { slug: 'gsi', url: 'https://maps.gsi.go.jp/' },
+];
+---
+
+<Base lang={lang} title={t('about.title')} active="about">
+  <h1 class="page-title">{t('about.title')}</h1>
+  <p class="page-sub">{t('about.sub')}</p>
+
+  <div class="prose">
+    {/* No disclaimer card above the table: it repeated, less precisely, what
+        the Terms of use section below now says, and the footer carries the
+        emergency numbers on every page. */}
+    <nav class="jump-nav" aria-label={t('nav.menu')}>
+      <a href="#data">{t('about.dataTitle')}</a>
+      <a href="#terms">{t('terms.title')}</a>
+    </nav>
+    <h2 id="data">{t('about.dataTitle')}</h2>
+    <div class="card table-scroll">
+      <table class="data">
+        <thead>
+          <tr>
+            <th>{t('common.source')}</th>
+            <th>{t('about.colData')}</th>
+            <th>{t('about.colLicense')}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {
+            sources.map((s) => (
+              <tr>
+                <td>
+                  <a href={s.url} target="_blank" rel="noopener">
+                    {t(`src.${s.slug}.name` as UIKey)}
+                  </a>
+                </td>
+                <td>{t(`src.${s.slug}.what` as UIKey)}</td>
+                <td>{t(`src.${s.slug}.license` as UIKey)}</td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </div>
+
+    <p class="card-note">{t('about.updatedNote')}</p>
+    <p class="card-note">{t('about.builtWith')}</p>
+
+    <h2 id="terms">{t('terms.title')}</h2>
+    <div class="card terms">
+      <p class="card-note terms-date">{`${t('terms.updated')}: ${termsDate}`}</p>
+      <p>{t('terms.intro')}</p>
+      <ol class="terms-toc">
+        {termsSections.map((s) => (
+          <li>
+            <a href={`#terms-${s}`}>{t(`terms.${s}.h` as UIKey)}</a>
+          </li>
+        ))}
+      </ol>
+      {
+        termsSections.map((s) => (
+          <>
+            <h3 id={`terms-${s}`}>{t(`terms.${s}.h` as UIKey)}</h3>
+            <p>{t(`terms.${s}.p` as UIKey)}</p>
+          </>
+        ))
+      }
+    </div>
+  </div>
+</Base>

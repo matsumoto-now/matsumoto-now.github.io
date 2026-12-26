@@ -1,0 +1,64 @@
+name: Check official facts
+
+on:
+  schedule:
+    # Weekly comparison of src/data/facts.json with the official pages. On the
+    # first Monday of April (new fiscal year: fees, hours, counters move) and
+    # October it asks for a complete re-read whatever the result.
+    - cron: '41 3 * * 1'
+  workflow_dispatch:
+    inputs:
+      full:
+        description: Ask for a complete re-read
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: check-official-facts
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      # The garbage hours are only in the city's district PDF
+      - name: Install pdftotext
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils
+
+      - name: Compare with the official pages
+        env:
+          FULL: ${{ inputs.full }}
+        run: |
+          today=$(date +%m%d)
+          flag=''
+          if [ "$FULL" = 'true' ] || { [ "$GITHUB_EVENT_NAME" = 'schedule' ] && [[ "$today" =~ ^(04|10)0[1-7]$ ]]; }; then
+            flag='--full'
+          fi
+          node scripts/check-official-facts.mjs --report report.md $flag
+
+      # One issue at a time: a new report joins the open one as a comment, unless
+      # it says the same as the last one.
+      - name: Open or update the issue
+        if: hashFiles('report.md') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh label create official-facts --color fab219 --description 'A hand-typed official fact needs checking' --force
+          open=$(gh issue list --label official-facts --state open --json number --jq '.[0].number // empty')
+          if [ -n "$open" ]; then
+            last=$(gh issue view "$open" --json body,comments --jq '[.body, .comments[].body] | last' | tr -d '\r')
+            [ "$last" = "$(cat report.md)" ] || gh issue comment "$open" --body-file report.md
+          else
+            gh issue create --title "Official facts to check ($(date +%Y-%m))" --label official-facts --body-file report.md
+          fi

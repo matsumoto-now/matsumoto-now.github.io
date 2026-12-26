@@ -1,0 +1,160 @@
+---
+import Base from '../../layouts/Base.astro';
+import ServiceCard from '../../components/ServiceCard.astro';
+import { useTranslations, langParams, asLang, localePath } from '../../i18n/utils';
+import { features } from '../../features';
+import { formatFact, type FactId } from '../../i18n/facts';
+import { weekdays } from '../../lib/weekdays';
+
+export function getStaticPaths() {
+  return features.residentsPage ? langParams : [];
+}
+
+const lang = asLang(Astro.params.lang);
+const t = useTranslations(lang);
+const fact = (id: FactId) => formatFact(lang, id);
+const day = weekdays(lang);
+const monFri = `${day(1)}–${day(5)}`;
+const cityHall = features.cityHallPage ? localePath(lang, 'city-hall') : null;
+
+const CITY = 'https://www.city.matsumoto.nagano.jp';
+const PREF = 'https://www.pref.nagano.lg.jp';
+
+const jumps = [
+  ['help', t('jump.help')],
+  ['moving', t('jump.moving')],
+  ['card', t('jump.card')],
+  ['passport', t('jump.passport')],
+  ['licence', t('jump.licence')],
+];
+
+// The embassy, or the consulate that covers Nagano where that is another office.
+// Only sites confirmed to be official; every other country is covered
+// by the foreign ministry's list linked underneath.
+const embassies: [string, string][] = [
+  ['BR', 'https://www.gov.br/mre/pt-br/consulado-toquio'],
+  ['CN', 'https://jp.china-embassy.gov.cn/'],
+  ['DE', 'https://japan.diplo.de/'],
+  ['ES', 'https://www.exteriores.gob.es/Embajadas/tokio/es/Paginas/index.aspx'],
+  ['FR', 'https://jp.diplomatie.gouv.fr/fr'],
+  ['GB', 'https://www.gov.uk/world/organisations/british-embassy-tokyo'],
+  ['IT', 'https://ambtokyo.esteri.it/it/'],
+  ['KR', 'https://overseas.mofa.go.kr/jp-niigata-ko/index.do'], // Niigata covers Nagano
+  ['NO', 'https://www.norway.no/ja/japan/'],
+  ['PH', 'https://nagoyapcg.dfa.gov.ph'], // Nagoya covers Nagano
+  ['PT', 'https://toquio.embaixadaportugal.mne.gov.pt/'],
+  ['US', 'https://jp.usembassy.gov/passports/'],
+];
+const region = new Intl.DisplayNames(lang, { type: 'region' });
+const countries = embassies
+  .map(([code, href]) => ({ href, name: region.of(code) ?? code }))
+  .sort((a, b) => a.name.localeCompare(b.name, lang));
+---
+
+<Base lang={lang} title={t('resi.title')} description={t('resi.subtitle')} active="residents">
+  <h1 class="page-title">{t('resi.title')}</h1>
+  <p class="page-sub">{t('resi.subtitle')}</p>
+  <nav class="jump-row" aria-label={t('svc.jump')}>
+    {jumps.map(([id, label]) => <a href={`#${id}`}>{label}</a>)}
+  </nav>
+
+  <div class="grid">
+    <ServiceCard
+      lang={lang}
+      id="help"
+      wide
+      title={t('resi.helpTitle')}
+      desc={t('resi.helpDesc')}
+      places={[{
+        name: '松本市多文化共生プラザ（Mウイング3階）',
+        address: `松本市中央${fact('plaza.block')}`,
+        hours: [
+          `${day(1, 2, 3, 5)} ${fact('plaza.weekday')}`,
+          `${day(4)} ${fact('plaza.thursday')}`,
+          `${day(6)} ${fact('plaza.saturday')}`,
+          t('resi.helpClosed'),
+        ],
+        tel: [{ number: fact('plaza.tel') }],
+      }]}
+      links={[
+        { href: `${CITY}/soshiki/6/4162.html`, text: t('svc.official') },
+        { href: `${CITY}/soshiki/6/2947.html`, text: t('resi.helpGuide') },
+        { href: `${CITY}/soshiki/6/2703.html`, text: t('resi.helpDisaster') },
+      ]}
+    />
+
+    <ServiceCard
+      lang={lang}
+      id="moving"
+      title={t('resi.moveTitle')}
+      desc={t('resi.moveDesc')}
+      bring={t('resi.moveBring')}
+      notes={[t('resi.moveBirth')]}
+      links={[
+        { href: `${CITY}/site/benricho/3357.html`, text: t('resi.moveIn') },
+        { href: `${CITY}/site/benricho/3356.html`, text: t('resi.moveWithin') },
+        { href: `${CITY}/site/benricho/84209.html`, text: t('resi.moveOut') },
+        { href: `${CITY}/soshiki/50/173432.html`, text: t('resi.moveVideo') },
+        { href: `${CITY}/site/kosodate/3340.html`, text: t('resi.moveBirthLink') },
+      ]}
+      cross={cityHall ? { href: `${cityHall}#branches`, text: t('resi.moveCross') } : undefined}
+    />
+
+    <ServiceCard
+      lang={lang}
+      id="card"
+      title={t('resi.cardTitle')}
+      desc={t('resi.cardDesc')}
+      places={[{
+        name: '東京出入国在留管理局 長野出張所（長野第一合同庁舎3階）',
+        address: `長野市旭町${fact('immigrationOffice.block')}`,
+        hours: [`${monFri} ${fact('immigration.hours')}`, t('svc.closed')],
+        tel: [
+          { number: fact('immigrationOffice.tel') },
+          { number: fact('immigration.tel'), label: t('resi.cardInfo') },
+        ],
+      }]}
+      notes={[t('resi.cardWhen'), t('resi.cardNote')]}
+      links={[
+        { href: 'https://www.moj.go.jp/isa/applications/procedures/16-3.html', text: t('resi.cardLink') },
+        { href: `${CITY}/soshiki/50/3347.html`, text: t('resi.cardMyNumber') },
+      ]}
+    />
+
+    <ServiceCard
+      lang={lang}
+      id="passport"
+      title={t('resi.passTitle')}
+      desc={t('resi.passDesc')}
+      links={[
+        { href: 'https://www.mofa.go.jp/about/emb_cons/protocol/index.html', text: t('resi.passOthers') },
+      ]}
+      cross={cityHall ? { href: `${cityHall}#passport`, text: t('resi.passCross') } : undefined}
+    >
+      <ul class="country-list">
+        {countries.map((c) => <li><a href={c.href} target="_blank" rel="noopener">{c.name}</a></li>)}
+      </ul>
+    </ServiceCard>
+
+    <ServiceCard
+      lang={lang}
+      id="licence"
+      title={t('resi.convTitle')}
+      desc={t('resi.convDesc')}
+      places={[{
+        name: '中南信運転免許センター',
+        address: '塩尻市大字宗賀字桔梗ヶ原73-116',
+        tel: [{ number: fact('conversionCentre.tel') }],
+      }]}
+      bring={t('resi.convBring')}
+      cost={t('resi.convCost')}
+      notes={[t('resi.convNote')]}
+      links={[
+        { href: `${PREF}/police/menkyo/shiken/annai/nihonmenkyo.html`, text: t('svc.official') },
+        { href: `${PREF}/police/menkyo/shiken/annai/kirikaeenglish.html`, text: t('resi.convEnglish') },
+        { href: `${PREF}/police/menkyo/shiken/kokusai.html`, text: t('resi.convRules') },
+      ]}
+      cross={cityHall ? { href: `${cityHall}#licence`, text: t('resi.convCross') } : undefined}
+    />
+  </div>
+</Base>

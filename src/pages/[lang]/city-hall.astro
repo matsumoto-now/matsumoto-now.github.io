@@ -1,0 +1,182 @@
+---
+import Base from '../../layouts/Base.astro';
+import CheckedNote from '../../components/CheckedNote.astro';
+import ServiceCard from '../../components/ServiceCard.astro';
+import { useTranslations, langParams, asLang, localePath } from '../../i18n/utils';
+import { features } from '../../features';
+import { formatFact, type FactId } from '../../i18n/facts';
+import { branches, cityHall, mapsUrl, officeName } from '../../lib/city-offices';
+import { weekdays } from '../../lib/weekdays';
+
+export function getStaticPaths() {
+  return features.cityHallPage ? langParams : [];
+}
+
+const lang = asLang(Astro.params.lang);
+const t = useTranslations(lang);
+const fact = (id: FactId) => formatFact(lang, id);
+const day = weekdays(lang);
+const monFri = `${day(1)}–${day(5)}`;
+const closed = t('svc.closed');
+const residents = features.residentsPage ? localePath(lang, 'residents') : null;
+
+const CITY = 'https://www.city.matsumoto.nagano.jp';
+const PREF = 'https://www.pref.nagano.lg.jp';
+
+const jumps = [
+  ['hall', t('jump.hall')],
+  ['branches', t('jump.branches')],
+  ['passport', t('jump.passport')],
+  ['licence', t('jump.licence')],
+  ['car', t('jump.car')],
+];
+---
+
+<Base lang={lang} title={t('hall.title')} description={t('hall.subtitle')} active="city-hall">
+  <h1 class="page-title">{t('hall.title')}</h1>
+  <p class="page-sub">{t('hall.subtitle')}</p>
+  <nav class="jump-row" aria-label={t('svc.jump')}>
+    {jumps.map(([id, label]) => <a href={`#${id}`}>{label}</a>)}
+  </nav>
+
+  <div class="grid">
+    <ServiceCard
+      lang={lang}
+      id="hall"
+      wide
+      title={t('hall.mainTitle')}
+      desc={t('hall.mainDesc')}
+      places={[{
+        name: '松本市役所 東庁舎1階 市民課',
+        address: '松本市丸の内3-7',
+        map: mapsUrl(cityHall),
+        hours: [`${monFri} ${fact('citizens.hours')}`, t('hall.saturday'), closed],
+        tel: [
+          { number: fact('citizens.tel'), label: '市民課', ja: true },
+          { number: cityHall.tel, label: t('hall.phoneHours') },
+        ],
+      }]}
+      links={[
+        { href: `${CITY}/site/benricho/3331.html`, text: t('svc.official') },
+        { href: `${CITY}/soshiki/50/2943.html`, text: t('hall.booking') },
+        { href: `${CITY}/soshiki/50/2949.html`, text: t('hall.saturdayLink') },
+      ]}
+    />
+
+    <section class="card col-12 svc-card" id="branches" aria-labelledby="branches-h">
+      <div class="nearest-head">
+        <div>
+          <h2 id="branches-h">{t('hall.branchesTitle')}</h2>
+          <p class="card-sub">{t('hall.branchesDesc')}</p>
+        </div>
+        <button class="primary-btn" type="button" data-nearest-btn disabled>
+          <span aria-hidden="true">⌖</span>
+          {t('hall.nearest')}
+        </button>
+      </div>
+      <ol class="nearest-list" data-nearest-list aria-live="polite"></ol>
+      <div id="office-map" class="map-frame office-map"></div>
+      <dl class="svc-facts">
+        <dt>{t('svc.hours')}</dt>
+        <dd><div>{monFri} {fact('branches.hours')}</div><div>{closed}</div></dd>
+      </dl>
+      <details class="table-view">
+        <summary>{t('hall.allBranches')}</summary>
+        <ul class="office-list">
+          {branches.map((o) => (
+            <li>
+              <strong>{officeName(o, lang)}</strong>
+              <span><a href={mapsUrl(o)} target="_blank" rel="noopener"><span lang="ja">{o.address}</span></a> · <a href={`tel:${o.tel.replaceAll('-', '')}`}>{o.tel}</a></span>
+            </li>
+          ))}
+        </ul>
+      </details>
+      <ul class="svc-links">
+        <li><a href={`${CITY}/site/benricho/4203.html`} target="_blank" rel="noopener">{t('svc.official')}</a></li>
+      </ul>
+      <CheckedNote lang={lang} />
+      <p class="card-note">{t('attr.city')} (CC BY 4.0) · {t('attr.gsi')}</p>
+    </section>
+
+    <ServiceCard
+      lang={lang}
+      id="passport"
+      title={t('hall.passportTitle')}
+      desc={t('hall.passportDesc')}
+      places={[{
+        name: '長野県松本地域振興局（松本合同庁舎）',
+        address: `松本市大字島立${fact('passport.block')}`,
+        hours: [
+          `${day(1, 3, 5)} ${fact('passport.monWedFri')}`,
+          `${day(2, 4)} ${fact('passport.tueThu')}`,
+          `${day(0)} ${fact('passport.sundayMorning')}, ${fact('passport.sundayAfternoon')} — ${t('hall.passportSunday')}`,
+          closed,
+        ],
+        tel: [{ number: fact('passport.tel') }],
+      }]}
+      notes={[t('hall.passportOutage'), t('hall.passportNote')]}
+      links={[
+        { href: `${PREF}/kokusai/sangyo/kokusai/passport/annai/index.html`, text: t('svc.official') },
+        { href: `${PREF}/kokusai/sangyo/kokusai/passport/annai/shinsei/index.html`, text: t('hall.passportDocs') },
+        { href: 'https://myna.go.jp/html/info/index.html', text: t('hall.passportOnline') },
+      ]}
+      cross={residents ? { href: `${residents}#passport`, text: t('hall.passportCross') } : undefined}
+    />
+
+    <ServiceCard
+      lang={lang}
+      id="licence"
+      title={t('hall.licTitle')}
+      desc={t('hall.licDesc')}
+      places={[{
+        name: '中南信運転免許センター',
+        address: '塩尻市大字宗賀字桔梗ヶ原73-116',
+        hours: [`${monFri} ${fact('licence.morning')}, ${fact('licence.afternoon')}`, t('hall.licSunday'), closed],
+        tel: [{ number: fact('licence.tel') }],
+      }]}
+      bring={t('hall.licBring')}
+      cost={t('hall.licCost')}
+      notes={[t('hall.licSenior'), t('hall.licPolice')]}
+      links={[
+        { href: `${PREF}/police/menkyo/koushin/annai/annai.html`, text: t('svc.official') },
+        { href: `${PREF}/police/menkyo/koushin/henkou.html`, text: t('hall.licAddress') },
+        { href: `${PREF}/police/menkyo/koushin/kokugai.html`, text: t('hall.licIntl') },
+      ]}
+      cross={residents ? { href: `${residents}#licence`, text: t('hall.licCross') } : undefined}
+    />
+
+    <ServiceCard
+      lang={lang}
+      id="car"
+      wide
+      title={t('hall.carTitle')}
+      desc={t('hall.carDesc')}
+      places={[
+        {
+          label: t('hall.carRegular'),
+          name: '松本自動車検査登録事務所',
+          address: `松本市平田東${fact('carRegular.block')}`,
+          hours: [`${monFri} ${fact('carRegular.morning')}, ${fact('carRegular.afternoon')}`, closed],
+          tel: [{ number: fact('carRegular.tel') }],
+        },
+        {
+          label: t('hall.carKei'),
+          name: '軽自動車検査協会 松本支所',
+          address: `松本市平田東${fact('carKei.block')}`,
+          hours: [`${monFri} ${fact('carKei.morning')}, ${fact('carKei.afternoon')}`, closed],
+          tel: [{ number: fact('carKei.tel') }],
+        },
+      ]}
+      links={[
+        { href: 'https://wwwtb.mlit.go.jp/hokushin/nagano/01.html', text: `${t('svc.official')} — ${t('hall.carRegular')}` },
+        { href: 'https://www.keikenkyo.or.jp/office/details.html?pdid=44', text: `${t('svc.official')} — ${t('hall.carKei')}` },
+        { href: 'https://www.jidoushatouroku-portal.mlit.go.jp/jidousha/kensatoroku/', text: t('hall.carPortal') },
+      ]}
+    />
+  </div>
+</Base>
+
+<script>
+  import { initCityHallPage } from '../../lib/city-hall-page';
+  initCityHallPage();
+</script>

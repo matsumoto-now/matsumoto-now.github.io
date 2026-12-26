@@ -1,0 +1,131 @@
+---
+import Base from '../../layouts/Base.astro';
+import { useTranslations, langParams, asLang } from '../../i18n/utils';
+import { features } from '../../features';
+import { formatFact, telHref, type FactId } from '../../i18n/facts';
+
+export function getStaticPaths() {
+  return features.safetyPage ? langParams : [];
+}
+
+const lang = asLang(Astro.params.lang);
+const t = useTranslations(lang);
+const fact = (id: FactId) => formatFact(lang, id);
+---
+
+<Base lang={lang} title={t('safety.title')} description={t('safety.subtitle')} active="safety">
+  <h1 class="page-title">{t('safety.title')}</h1>
+  <p class="page-sub">{t('safety.subtitle')}</p>
+
+  <div class="grid">
+    <section class="card col-12">
+      <h2>{t('dash.policeTitle')}</h2>
+      <ul class="contact-list">
+        <li>
+          <a class="tel" href="tel:110">110</a>
+          <div class="what">
+            <div class="title">{t('safety.police110')}</div>
+            <div class="meta">{t('safety.police110Desc')}</div>
+          </div>
+        </li>
+        <li>
+          <a class="tel" href="tel:%239110">#9110</a>
+          <div class="what">
+            <div class="title">{t('safety.consult')}</div>
+            <div class="meta">{t('safety.consultDesc')}</div>
+          </div>
+        </li>
+        <li>
+          <a class="tel" href={telHref(fact('policeStation.tel'))}>{fact('policeStation.tel')}</a>
+          <div class="what">
+            <div class="title">
+              <a
+                href="https://www.pref.nagano.lg.jp/police/keisatsusho/matsumoto.html"
+                target="_blank"
+                rel="noopener"
+              >
+                {t('safety.station')}
+              </a>
+            </div>
+            <div class="meta">{t('safety.stationDesc')}</div>
+          </div>
+        </li>
+      </ul>
+      <p class="card-note">
+        {t('safety.app110')}
+        <a
+          href="https://www.npa.go.jp/bureau/safetylife/110/app/index.html"
+          target="_blank"
+          rel="noopener"
+        >
+          {t('safety.app110Link')} <span aria-hidden="true">↗</span>
+        </a>
+      </p>
+    </section>
+
+    <section class="card col-6">
+      <h2>
+        <a href="https://www.raipolice-nagano.jp/" target="_blank" rel="noopener">
+          {t('safety.raipolice')} ↗
+        </a>
+      </h2>
+      <p class="card-sub">{t('safety.raipoliceDesc')}</p>
+      <p class="flush">
+        <a href="https://map.police.nagano.dsvc.jp/" target="_blank" rel="noopener">
+          {t('safety.map')} ↗
+        </a>
+        <br />
+        <span class="card-note block">{t('safety.mapDesc')}</span>
+      </p>
+    </section>
+
+    <section class="card col-6">
+      <h2>
+        <a
+          href="https://www.city.matsumoto.nagano.jp/soshiki/7/2746.html"
+          target="_blank"
+          rel="noopener"
+        >
+          {t('safety.anshin')} ↗
+        </a>
+      </h2>
+      <p class="card-sub flush">{t('safety.anshinDesc')}</p>
+    </section>
+
+    <section class="card col-5">
+      <div class="card-head">
+        <h2>{t('crime.title')}</h2>
+        <span class="updated" data-crime-year />
+      </div>
+      <p class="card-sub">{t('crime.subtitle')}</p>
+      <div data-widget="crime">
+        <p class="placeholder">{t('common.loading')}</p>
+      </div>
+      <p class="card-note">
+        {t('crime.note')}{' '}
+        <a
+          href="https://www.pref.nagano.lg.jp/police/toukei/hanzai/opendata.html"
+          target="_blank"
+          rel="noopener"
+        >
+          {t('crime.source')}
+        </a>
+      </p>
+    </section>
+
+    <section class="card col-7">
+      <div class="card-head">
+        <h2>{t('crime.topAreas')}</h2>
+        <span class="updated" data-crime-year />
+      </div>
+      <div data-widget="crime-detail">
+        <p class="placeholder">{t('common.loading')}</p>
+      </div>
+    </section>
+  </div>
+</Base>
+
+<script>
+  import { initSafetyPage } from '../../lib/crime';
+  initSafetyPage();
+</script>

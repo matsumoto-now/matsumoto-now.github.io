@@ -1,0 +1,18 @@
+---
+/** When the facts above were last compared with the official pages, and a
+ *  warning once that is too long ago. Evaluated at build time: the scheduled
+ *  data refreshes rebuild the site many times a day. */
+import { useTranslations } from '../i18n/utils';
+import type { Lang } from '../i18n/ui';
+import { FACTS_CHECKED, factsAreStale } from '../lib/city-offices';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+const checked = new Intl.DateTimeFormat(lang, { dateStyle: 'long', timeZone: 'Asia/Tokyo' }).format(FACTS_CHECKED);
+---
+
+{factsAreStale() && <p class="svc-stale">{t('svc.stale')}</p>}
+<p class="card-note">{t('svc.checked').replace('{date}', checked)}</p>

@@ -1,0 +1,222 @@
+---
+import Base from '../../layouts/Base.astro';
+import { useTranslations, langParams, asLang } from '../../i18n/utils';
+import { features } from '../../features';
+
+export function getStaticPaths() {
+  return features.weatherPage ? langParams : [];
+}
+
+const lang = asLang(Astro.params.lang);
+const t = useTranslations(lang);
+---
+
+<Base lang={lang} title={t('weather.title')} description={t('weather.subtitle')} active="weather">
+  <h1 class="page-title">{t('weather.title')}</h1>
+  <p class="page-sub">{t('weather.subtitle')}</p>
+
+  {
+    (features.weekOutlook || features.currentConditions) && (
+      <section class="wx-summary" data-widget="summary" aria-label={t('common.today')} aria-busy="true">
+        <p class="placeholder flush">{t('common.loading')}</p>
+      </section>
+    )
+  }
+
+  <nav class="jump-nav" aria-label={t('nav.menu')}>
+    <a href="#forecast">{t('wx.groupForecast')}</a>
+    <a href="#health">{t('wx.groupHealth')}</a>
+    <a href="#more">{t('wx.groupMore')}</a>
+  </nav>
+
+  <div class="grid">
+    <h2 class="group-title col-12" id="forecast">{t('wx.groupForecast')}</h2>
+
+    {
+      features.currentConditions && (
+        <section class="card col-5">
+          <div class="card-head">
+            <h3>{t('now.title')}</h3>
+            <span class="updated" data-now-updated />
+          </div>
+          <p class="card-sub">{t('now.station')}</p>
+          <div data-widget="now">
+            <p class="placeholder">{t('common.loading')}</p>
+          </div>
+        </section>
+      )
+    }
+
+    {
+      features.hourlyTemperature && (
+        <section class="card col-7">
+          <div class="card-head">
+            <h3>{t('forecast.hourly')}</h3>
+            <span class="updated" data-forecast-updated />
+          </div>
+          <p class="card-sub">{t('forecast.attribution')}</p>
+          <div data-widget="hourly-temp">
+            <p class="placeholder">{t('common.loading')}</p>
+          </div>
+        </section>
+      )
+    }
+
+    {
+      features.weekOutlook && (
+        <section class="card col-12">
+          <h3>{t('forecast.week')}</h3>
+          <p class="card-sub">{t('forecast.attribution')}</p>
+          <div data-widget="week">
+            <p class="placeholder">{t('common.loading')}</p>
+          </div>
+        </section>
+      )
+    }
+
+    {
+      features.precipitationChart && (
+        <section class="card col-12">
+          <h3>{t('forecast.precip')}</h3>
+          <p class="card-sub">{t('forecast.attribution')}</p>
+          <div data-widget="precip">
+            <p class="placeholder">{t('common.loading')}</p>
+          </div>
+        </section>
+      )
+    }
+
+    <h2 class="group-title col-12" id="health">{t('wx.groupHealth')}</h2>
+
+    {
+      features.heatIndex && (
+        <section class="card col-6">
+          <div class="card-head">
+            <h3>{t('heat.title')}</h3>
+            <span class="updated" data-heat-updated />
+          </div>
+          <p class="card-sub">{t('heat.subtitle')}</p>
+          <div data-widget="heat">
+            <p class="placeholder">{t('common.loading')}</p>
+          </div>
+          <p class="card-note">{t('heat.source')}</p>
+        </section>
+      )
+    }
+
+    {
+      features.uv && (
+        <section class="card col-6">
+          <h3>{t('forecast.uv')}</h3>
+          <p class="card-sub">{t('forecast.attribution')}</p>
+          <div data-widget="uv">
+            <p class="placeholder">{t('common.loading')}</p>
+          </div>
+        </section>
+      )
+    }
+
+    {
+      features.airQuality && (
+        <section class="card col-12">
+          <div class="card-head">
+            <h3>{t('air.title')}</h3>
+            <span class="updated" data-air-updated />
+          </div>
+          <p class="card-sub">{t('air.subtitle')}</p>
+          <div data-widget="air">
+            <p class="placeholder">{t('common.loading')}</p>
+          </div>
+          <p class="card-note">
+            {t('air.stationNote')}
+            <a href="https://soramame.env.go.jp/" target="_blank" rel="noopener">
+              soramame.env.go.jp
+            </a>
+          </p>
+        </section>
+      )
+    }
+
+    {
+      features.measuredAir && (
+        <section class="card col-6">
+          <div class="card-head">
+            <h3>{t('airStation.title')}</h3>
+            <span class="updated" data-air-station-updated />
+          </div>
+          <p class="card-sub">{t('airStation.subtitle')}</p>
+          <div data-widget="air-station">
+            <p class="placeholder">{t('common.loading')}</p>
+          </div>
+          <p class="card-note">
+            {t('airStation.note')}
+            <a href="https://soramame.env.go.jp/" target="_blank" rel="noopener">
+              soramame.env.go.jp
+            </a>
+          </p>
+        </section>
+      )
+    }
+
+    {
+      features.pollen && (
+        <section class="card col-6">
+          <h3>{t('pollen.title')}</h3>
+          <p class="card-sub">{t('pollen.subtitle')}</p>
+          <div data-widget="pollen">
+            <p class="placeholder">{t('common.loading')}</p>
+          </div>
+        </section>
+      )
+    }
+
+    <h2 class="group-title col-12" id="more">{t('wx.groupMore')}</h2>
+
+
+    {
+      features.sun && (
+        <section class="card col-6">
+          <h3>{t('sun.title')}</h3>
+          <p class="card-sub">{t('sun.subtitle')}</p>
+          <div data-widget="sun">
+            <p class="placeholder">{t('common.loading')}</p>
+          </div>
+        </section>
+      )
+    }
+
+    {
+      features.moon && (
+        <section class="card col-6">
+          <h3>{t('moon.title')}</h3>
+          <p class="card-sub">{t('moon.subtitle')}</p>
+          <div data-widget="moon">
+            <p class="placeholder">{t('common.loading')}</p>
+          </div>
+        </section>
+      )
+    }
+
+    {
+      features.stationMap && (
+        <section class="card col-12">
+          <div class="card-head">
+            <h3>{t('stations.title')}</h3>
+            <span class="updated" data-stations-updated />
+          </div>
+          <p class="card-sub">{t('stations.subtitle')}</p>
+          <div data-widget="stations">
+            <p class="placeholder">{t('common.loading')}</p>
+          </div>
+        </section>
+      )
+    }
+
+
+  </div>
+</Base>
+
+<script>
+  import { initWidgets } from '../../lib/dashboard';
+  initWidgets();
+</script>
