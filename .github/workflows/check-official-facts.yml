@@ -1,0 +1,45 @@
+name: Check official facts
+
+on:
+  schedule:
+    # Weekly comparison of facts.json with the official pages. On the first Monday
+    # of April (new fiscal year: fees, hours, counters move) and October it asks
+    # for a complete re-read whatever the result.
+    - cron: '41 3 * * 1'
+  workflow_dispatch:
+    inputs:
+      full:
+        description: Ask for a complete re-read
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: check-official-facts
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      # The shared code: a private repository, read with a key that opens nothing else.
+      - uses: actions/checkout@v7
+        with:
+          repository: ${{ vars.CORE_REPO || 'matsumoto-now/city-now' }}
+          ref: ${{ vars.CORE_REF || 'main' }}
+          ssh-key: ${{ secrets.CORE_DEPLOY_KEY }}
+          persist-credentials: false
+
+      # This city, where the shared code looks for it.
+      - uses: actions/checkout@v7
+        with:
+          path: city
+
+      - uses: ./.github/actions/facts
+        with:
+          full: ${{ inputs.full }}
+          github-token: ${{ github.token }}

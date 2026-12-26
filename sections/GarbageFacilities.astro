@@ -1,0 +1,119 @@
+---
+/** Where to take waste yourself, bulky items, and the sorting guide. */
+import { formatFact, telHref, type FactId } from '@/i18n/facts';
+import type { Lang } from '@/i18n/ui';
+import { useTranslations } from '@/i18n/utils';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+const fact = (id: FactId) => formatFact(lang, id);
+
+// The city's own 「家庭ごみ・資源物の分け方・出し方」 exists in Japanese and eight
+// translations. Where the reader's language is one of them, link that edition
+// directly rather than the index page — the whole guide is a 2 MB PDF and
+// hunting for your language inside a Japanese page is the friction the link is
+// there to remove. The remaining four locales get the English edition, which is
+// what the site does elsewhere for curated content.
+const GUIDE_PDFS: Partial<Record<Lang, string>> = {
+  ja: '133616',
+  en: '133615',
+  zh: '133617',
+  ko: '133618',
+  es: '133619',
+  pt: '133620',
+  vi: '133621',
+  th: '133622',
+  tl: '133623',
+};
+const guideId = GUIDE_PDFS[lang] ?? GUIDE_PDFS.en;
+const guideUrl = `https://www.city.matsumoto.nagano.jp/uploaded/attachment/${guideId}.pdf`;
+const guideIsOwnLanguage = Boolean(GUIDE_PDFS[lang]);
+---
+
+<section class="card col-6">
+  <h2>{t('gb.ccTitle')}</h2>
+  <p class="badge" data-gb-facility="cc"></p>
+  <p class="card-sub">{t('gb.ccDesc')}</p>
+  <dl class="gb-facts">
+    <dt>{t('gb.hours')}</dt>
+    <dd>{t('gb.hoursValue')}</dd>
+    <dt>{t('gb.fee')}</dt>
+    <dd>{t('gb.ccFee')}</dd>
+    <dt>{t('gb.bring')}</dt>
+    <dd>{t('gb.ccBring')}</dd>
+    <dt>{t('gb.notAccepted')}</dt>
+    <dd>{t('gb.ccNo')}</dd>
+  </dl>
+  {/* Address confirmed twice over: it is the contact block on the city's own
+      waste pages, and the district calendars place 資源循環推進課 on the Clean
+      Center's second floor. Left in Japanese, like the phone numbers — it is
+      what you type into a maps app. */}
+  <p class="card-note">〒390-0851 松本市島内{fact('recycling.block')}</p>
+  <p class="card-note">
+    <a class="tel" href={telHref(fact('recycling.cleanCentreTel'))}>{fact('recycling.cleanCentreTel')}</a>
+    {' · '}
+    <a href="https://www.matsukuri.or.jp/facility/matsumoto/bring/" target="_blank" rel="noopener">
+      {t('gb.officialPage')} ↗
+    </a>
+  </p>
+  <p class="card-note">{t('gb.yearEndNote')}</p>
+</section>
+
+<section class="card col-6">
+  <h2>{t('gb.rcTitle')}</h2>
+  <p class="badge" data-gb-facility="rc"></p>
+  <p class="card-sub">{t('gb.rcDesc')}</p>
+  <dl class="gb-facts">
+    <dt>{t('gb.hours')}</dt>
+    <dd>{t('gb.hoursValue')}</dd>
+    <dt>{t('gb.fee')}</dt>
+    <dd>{t('gb.rcFee')}</dd>
+    <dt>{t('gb.bring')}</dt>
+    <dd>{t('gb.rcBring')}</dd>
+  </dl>
+  <p class="card-note">
+    <a class="tel" href={telHref(fact('recycling.tel'))}>{fact('recycling.tel')}</a>
+    {' · '}
+    <a href="https://www.city.matsumoto.nagano.jp/soshiki/53/2826.html" target="_blank" rel="noopener">
+      {t('gb.officialPage')} ↗
+    </a>
+  </p>
+  <p class="card-note">{t('gb.idNote')}</p>
+</section>
+
+<section class="card col-6">
+  <h2>{t('gb.bulkyTitle')}</h2>
+  <p class="card-sub">{t('gb.bulkyDesc')}</p>
+  <ol class="gb-steps">
+    <li>{t('gb.bulky1')}</li>
+    <li>{t('gb.bulky2')}</li>
+    <li>{t('gb.bulky3')}</li>
+  </ol>
+  <p class="card-note">
+    <a class="tel" href={telHref(fact('bulky.tel'))}>{fact('bulky.tel')}</a>
+    {' · '}
+    <a href="https://www.city.matsumoto.nagano.jp/soshiki/53/2854.html" target="_blank" rel="noopener">
+      {t('gb.bulkyFees')} ↗
+    </a>
+  </p>
+</section>
+
+<section class="card col-6">
+  <h2>{t('gb.sortTitle')}</h2>
+  <p class="card-sub">{t('gb.sortDesc')}</p>
+  <p>
+    <a class="gb-cta" href={guideUrl} target="_blank" rel="noopener">{t('gb.sortGuide')} ↗</a>
+  </p>
+  {!guideIsOwnLanguage && <p class="card-note">{t('gb.sortEnglishOnly')}</p>}
+  <p class="card-note">
+    <a href="https://www.city.matsumoto.nagano.jp/life/5/40/266/" target="_blank" rel="noopener">
+      {t('gb.dictionary')} ↗
+    </a>
+    <br />
+    {t('gb.dictionaryDesc')}
+  </p>
+  <p class="card-note">{t('gb.attribution')}</p>
+</section>

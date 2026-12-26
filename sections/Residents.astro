@@ -1,0 +1,82 @@
+---
+/** Help and paperwork for people who came from abroad. */
+import JumpRow from '@/components/JumpRow.astro';
+import ServiceCard from '@/components/ServiceCard.astro';
+import { features } from '@/features';
+import { formatFact, type FactId } from '@/i18n/facts';
+import type { Lang } from '@/i18n/ui';
+import { localePath, useTranslations } from '@/i18n/utils';
+import { weekdays } from '@/lib/weekdays';
+import HomePassports from '@region/cards/HomePassports.astro';
+import LicenceConversion from '@region/cards/LicenceConversion.astro';
+import ResidenceCard from '@region/cards/ResidenceCard.astro';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+const fact = (id: FactId) => formatFact(lang, id);
+const day = weekdays(lang);
+const cityHall = features.cityHallPage ? localePath(lang, 'city-hall') : null;
+
+const CITY = 'https://www.city.matsumoto.nagano.jp';
+---
+
+<JumpRow
+  lang={lang}
+  items={[
+    ['help', t('jump.help')],
+    ['moving', t('jump.moving')],
+    ['card', t('jump.card')],
+    ['passport', t('jump.passport')],
+    ['licence', t('jump.licence')],
+  ]}
+/>
+
+<div class="grid">
+  <ServiceCard
+    lang={lang}
+    id="help"
+    wide
+    title={t('resi.helpTitle')}
+    desc={t('resi.helpDesc')}
+    places={[{
+      name: '松本市多文化共生プラザ（Mウイング3階）',
+      address: `松本市中央${fact('plaza.block')}`,
+      hours: [
+        `${day(1, 2, 3, 5)} ${fact('plaza.weekday')}`,
+        `${day(4)} ${fact('plaza.thursday')}`,
+        `${day(6)} ${fact('plaza.saturday')}`,
+        t('resi.helpClosed'),
+      ],
+      tel: [{ number: fact('plaza.tel') }],
+    }]}
+    links={[
+      { href: `${CITY}/soshiki/6/4162.html`, text: t('svc.official') },
+      { href: `${CITY}/soshiki/6/2947.html`, text: t('resi.helpGuide') },
+      { href: `${CITY}/soshiki/6/2703.html`, text: t('resi.helpDisaster') },
+    ]}
+  />
+
+  <ServiceCard
+    lang={lang}
+    id="moving"
+    title={t('resi.moveTitle')}
+    desc={t('resi.moveDesc')}
+    bring={t('resi.moveBring')}
+    notes={[t('resi.moveOutage'), t('resi.moveBirth')]}
+    links={[
+      { href: `${CITY}/site/benricho/3357.html`, text: t('resi.moveIn') },
+      { href: `${CITY}/site/benricho/3356.html`, text: t('resi.moveWithin') },
+      { href: `${CITY}/site/benricho/84209.html`, text: t('resi.moveOut') },
+      { href: `${CITY}/soshiki/50/173432.html`, text: t('resi.moveVideo') },
+      { href: `${CITY}/site/kosodate/3340.html`, text: t('resi.moveBirthLink') },
+    ]}
+    cross={cityHall ? { href: `${cityHall}#branches`, text: t('resi.moveCross') } : undefined}
+  />
+
+  <ResidenceCard lang={lang} links={[{ href: `${CITY}/soshiki/50/3347.html`, text: t('resi.cardMyNumber') }]} />
+  <HomePassports lang={lang} />
+  <LicenceConversion lang={lang} />
+</div>

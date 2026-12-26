@@ -1,0 +1,242 @@
+{
+  "citizens": {
+    "fact": "City Hall: Citizens’ Division hours and phone",
+    "page": "city-hall",
+    "url": "https://www.city.matsumoto.nagano.jp/site/benricho/3331.html",
+    "values": {
+      "hours": "9:00-16:30",
+      "tel": "0263-33-9840"
+    },
+    "expect": [
+      "午前9時00分から午後4時30分",
+      "12月29日から1月3日",
+      "0263-33-9840"
+    ]
+  },
+  "switchboard": {
+    "fact": "City Hall: hours of the main number",
+    "page": "city-hall",
+    "url": "https://www.city.matsumoto.nagano.jp/soshiki/3/213817.html",
+    "values": {
+      "hours": "8:30-17:15",
+      "tel": "0263-34-3000"
+    },
+    "expect": [
+      "電話受付時間は、従来通り午前8時30分~午後5時15分",
+      "0263-34-3000"
+    ]
+  },
+  "saturday": {
+    "fact": "City Hall: 2nd Saturday opening",
+    "page": "city-hall",
+    "url": "https://www.city.matsumoto.nagano.jp/soshiki/50/2949.html",
+    "values": {
+      "hours": "9:00-15:00"
+    },
+    "expect": [
+      "午前9時から午後3時"
+    ]
+  },
+  "branches": {
+    "fact": "Branches: hours, closing days",
+    "page": "city-hall",
+    "url": "https://www.city.matsumoto.nagano.jp/site/benricho/4203.html",
+    "values": {
+      "hours": "9:00-16:30"
+    },
+    "expect": [
+      "午前9時~午後4時30分",
+      "12月29日~1月3日",
+      "内田出張所"
+    ]
+  },
+  "passport": {
+    "fact": "Passport: hours, phone, delay",
+    "page": "city-hall",
+    "url": "https://www.pref.nagano.lg.jp/kokusai/sangyo/kokusai/passport/annai/index.html",
+    "values": {
+      "monWedFri": "9:00-16:30",
+      "tueThu": "9:00-19:00",
+      "sundayMorning": "9:00-12:30",
+      "sundayAfternoon": "13:30-16:30",
+      "tel": "0263-40-1966",
+      "block": "1020",
+      "workingDays": 14,
+      "minutesBefore": 30
+    },
+    "expect": [
+      "0263-40-1966",
+      "島立1020",
+      "9時~16時30分",
+      "9時~19時",
+      "14日間(土日休日を除く)",
+      "日曜日が祝日の場合は交付(受取り)業務のみ",
+      "9時から12時30分",
+      "13時30分から16時30分",
+      "30分前まで"
+    ]
+  },
+  "plaza": {
+    "fact": "Multicultural Plaza: hours, phone, languages",
+    "page": "residents",
+    "url": "https://www.city.matsumoto.nagano.jp/soshiki/6/4162.html",
+    "values": {
+      "weekday": "9:30-18:00",
+      "thursday": "9:30-20:00",
+      "saturday": "9:30-17:00",
+      "tel": "0263-39-1106",
+      "block": "1-18-1",
+      "languages": 31
+    },
+    "expect": [
+      "0263-39-1106",
+      "午前9時30分~午後6時",
+      "木曜日は午前9時30分~午後8時",
+      "土曜日午前9時30分~午後5時",
+      "毎月第2・4水曜日",
+      "ポルトガル語・タイ語・中国語・英語",
+      "31言語",
+      "中央1-18-1"
+    ]
+  },
+  "moveIn": {
+    "fact": "Moving in: deadline and documents",
+    "page": "residents",
+    "url": "https://www.city.matsumoto.nagano.jp/site/benricho/3357.html",
+    "values": {
+      "days": 14
+    },
+    "expect": [
+      "14日以内",
+      "在留カードまたは特別永住者証明書",
+      "転出証明書は発行されません"
+    ]
+  },
+  "nightClinic": {
+    "fact": "Night emergency clinic: hours, phone, address, no injuries",
+    "page": "medical",
+    "url": "https://www.city.matsumoto.nagano.jp/site/benricho/1744.html",
+    "values": {
+      "hours": "19:00-22:00",
+      "tel": "0263-38-0622",
+      "block": "2-5-22"
+    },
+    "expect": [
+      "年中無休",
+      "午後7時から午後10時まで",
+      "0263-38-0622",
+      "城西2丁目5番22号",
+      "けが・やけどなどの外科的疾患の診療はできません"
+    ]
+  },
+  "dutyList": {
+    "fact": "Duty doctors: time the list is published",
+    "page": "medical",
+    "url": "https://www.matsu-med.or.jp/firstaid/",
+    "values": {
+      "published": "9:00"
+    },
+    "expect": [
+      "当番医は午前9時に更新いたします"
+    ]
+  },
+  "dutyDoctors": {
+    "fact": "Duty doctors: Sunday and holiday hours",
+    "page": "medical",
+    "url": "https://www.matsu-med.or.jp/firstaid/monthlist.php",
+    "values": {
+      "hours": "9:00-17:00"
+    },
+    "expect": [
+      "小児科・内科9:00~17:00"
+    ]
+  },
+  "policeStation": {
+    "fact": "Matsumoto Police Station: address, phone",
+    "page": "safety",
+    "url": "https://www.pref.nagano.lg.jp/police/keisatsusho/matsumoto.html",
+    "values": {
+      "tel": "0263-25-0110",
+      "block": "3-11-8"
+    },
+    "expect": [
+      "渚3-11-8",
+      "0263-25-0110"
+    ]
+  },
+  "fireBureau": {
+    "fact": "Fire bureau: address, phone",
+    "page": "fire",
+    "url": "https://www.m-kouiki119.jp/mrfb/shozaichi/",
+    "values": {
+      "tel": "0263-25-0119",
+      "block": "1-7-12"
+    },
+    "expect": [
+      "渚1-7-12",
+      "(0263)25-0119"
+    ]
+  },
+  "collection": {
+    "fact": "Garbage: when to put it out (district calendar PDF)",
+    "page": "garbage",
+    "url": "https://www.city.matsumoto.nagano.jp/uploaded/attachment/124182.pdf",
+    "values": {
+      "from": "7:00",
+      "to": "8:15"
+    },
+    "expect": [
+      "午前7:00~午前8:15まで"
+    ]
+  },
+  "cleanCentre": {
+    "fact": "Clean Center: hours, fee",
+    "page": "garbage",
+    "url": "https://www.matsukuri.or.jp/facility/matsumoto/bring/",
+    "values": {
+      "weekday": "8:30-16:30",
+      "saturday": "8:30-12:00",
+      "fee": "150円"
+    },
+    "expect": [
+      "午前8時30分~午後4時30分",
+      "午前8時30分~12時",
+      "150円"
+    ]
+  },
+  "recycling": {
+    "fact": "Bringing waste in: address, phones, fees",
+    "page": "garbage",
+    "url": "https://www.city.matsumoto.nagano.jp/soshiki/53/2826.html",
+    "values": {
+      "tel": "0263-40-0018",
+      "cleanCentreTel": "0263-47-2079",
+      "landfill": "110円",
+      "paper": "31円",
+      "furniture": "470-940円",
+      "block": "7576-1"
+    },
+    "expect": [
+      "0263-40-0018",
+      "0263-47-2079",
+      "110円",
+      "31円",
+      "470円",
+      "940円",
+      "島内7576番地1"
+    ]
+  },
+  "bulky": {
+    "fact": "Bulky waste: time, phone",
+    "page": "garbage",
+    "url": "https://www.city.matsumoto.nagano.jp/soshiki/53/2854.html",
+    "values": {
+      "by": "8:30",
+      "tel": "0263-47-1096"
+    },
+    "expect": [
+      "朝8時30分まで",
+      "0263-47-1096"
+    ]
+  }
+}

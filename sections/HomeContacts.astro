@@ -1,0 +1,21 @@
+---
+/** The city’s own numbers in the home page’s contact list. */
+import { formatFact, telHref, type FactId } from '@/i18n/facts';
+import type { Lang } from '@/i18n/ui';
+import { useTranslations } from '@/i18n/utils';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+const fact = (id: FactId) => formatFact(lang, id);
+---
+
+<li>
+  <a class="tel" href={telHref(fact('nightClinic.tel'))}>{fact('nightClinic.tel')}</a>
+  <div class="what">
+    <div class="title">{t('med.night')}</div>
+    <div class="meta">{t('med.nightDesc')}</div>
+  </div>
+</li>

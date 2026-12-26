@@ -1,0 +1,22 @@
+---
+/** The city’s night clinic, next to 119 on the medical page. */
+import { formatFact, telHref, type FactId } from '@/i18n/facts';
+import type { Lang } from '@/i18n/ui';
+import { useTranslations } from '@/i18n/utils';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+const fact = (id: FactId) => formatFact(lang, id);
+---
+
+<section class="card col-6 med-card">
+  <div class="med-head">
+    <a class="tel tel-big" href={telHref(fact('nightClinic.tel'))}>{fact('nightClinic.tel')}</a>
+    <h2>{t('med.night')}</h2>
+  </div>
+  <p class="card-sub">{t('med.nightDesc')}</p>
+  <p class="med-scope">{t('med.nightScope')}</p>
+</section>

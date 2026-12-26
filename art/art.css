@@ -1,0 +1,21 @@
+/* Matsumoto Castle (Karasu-jō, the black "crow castle") standing on the ridge */
+.site-header .castle {
+  position: absolute;
+  right: max(24px, calc((100% - 1120px) / 2 + 24px));
+  bottom: 14px;
+  width: 120px;
+  height: auto;
+  pointer-events: none;
+}
+/* Matsumoto's "crow castle": black lacquered walls, white plaster bands, grey tiles */
+.castle .stone { fill: #7a8697; }
+.castle .black { fill: #0b1520; }
+.castle .white { fill: #f4f6f8; }
+.castle .roof { fill: #75859a; }
+.castle .rail { fill: #c8402f; }
+@media (max-width: 760px) {
+  .site-header .castle { width: 72px; right: 16px; bottom: 16px; }
+}
+@media (max-width: 640px) {
+  .site-header .castle { width: 56px; bottom: 12px; }
+}

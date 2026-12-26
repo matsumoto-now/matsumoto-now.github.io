@@ -1,0 +1,24 @@
+---
+/** The city’s own safety mail service. */
+import type { Lang } from '@/i18n/ui';
+import { useTranslations } from '@/i18n/utils';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+---
+
+<section class="card col-6">
+  <h2>
+    <a
+      href="https://www.city.matsumoto.nagano.jp/soshiki/7/2746.html"
+      target="_blank"
+      rel="noopener"
+    >
+      {t('safety.anshin')} ↗
+    </a>
+  </h2>
+  <p class="card-sub flush">{t('safety.anshinDesc')}</p>
+</section>

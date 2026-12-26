@@ -1,0 +1,40 @@
+name: Fetch monthly data
+
+on:
+  schedule:
+    # Slow-moving data: crime statistics (yearly), bus timetables, shelters, and
+    # the waste calendar (new every April).
+    - cron: '23 3 5 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write # to start the deploy workflow after committing new data
+
+concurrency:
+  group: fetch-monthly
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      # The shared code: a private repository, read with a key that opens nothing else.
+      - uses: actions/checkout@v7
+        with:
+          repository: ${{ vars.CORE_REPO || 'matsumoto-now/city-now' }}
+          ref: ${{ vars.CORE_REF || 'main' }}
+          ssh-key: ${{ secrets.CORE_DEPLOY_KEY }}
+          persist-credentials: false
+
+      # This city, where the shared code looks for it.
+      - uses: actions/checkout@v7
+        with:
+          path: city
+
+      - uses: ./.github/actions/fetch
+        with:
+          what: monthly
+          github-token: ${{ github.token }}
+          deepl-api-key: ${{ secrets.DEEPL_API_KEY }}

@@ -1,0 +1,42 @@
+name: Fetch city data
+
+on:
+  schedule:
+    # Twice an hour on paper; GitHub drops most runs of busy schedules. Minutes
+    # away from :00 and :30 are less crowded. This file's name is also used by the
+    # Cloudflare Worker that starts it on time.
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write # to start the deploy workflow after committing new data
+
+concurrency:
+  group: fetch-frequent
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      # The shared code: a private repository, read with a key that opens nothing else.
+      - uses: actions/checkout@v7
+        with:
+          repository: ${{ vars.CORE_REPO || 'matsumoto-now/city-now' }}
+          ref: ${{ vars.CORE_REF || 'main' }}
+          ssh-key: ${{ secrets.CORE_DEPLOY_KEY }}
+          persist-credentials: false
+
+      # This city, where the shared code looks for it.
+      - uses: actions/checkout@v7
+        with:
+          path: city
+
+      - uses: ./.github/actions/fetch
+        with:
+          what: frequent
+          github-token: ${{ github.token }}
+          # Optional: a DeepL key (free plan) to translate alert titles into English.
+          deepl-api-key: ${{ secrets.DEEPL_API_KEY }}

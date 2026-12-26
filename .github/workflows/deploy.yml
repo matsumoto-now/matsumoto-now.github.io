@@ -1,0 +1,53 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    # Every night (03:13 in Japan), to publish changes made in the shared code.
+    - cron: '13 18 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      # The shared code: a private repository, read with a key that opens nothing else.
+      - uses: actions/checkout@v7
+        with:
+          repository: ${{ vars.CORE_REPO || 'matsumoto-now/city-now' }}
+          ref: ${{ vars.CORE_REF || 'main' }}
+          ssh-key: ${{ secrets.CORE_DEPLOY_KEY }}
+          persist-credentials: false
+
+      # This city, where the shared code looks for it.
+      - uses: actions/checkout@v7
+        with:
+          path: city
+
+      - uses: ./.github/actions/build
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
