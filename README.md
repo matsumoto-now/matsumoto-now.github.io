@@ -47,18 +47,17 @@ Off, until the permission is written here:
 
 - `alertsPage`: the city's RSS feeds and 松本安心ネット. The city's
   [terms](https://www.city.matsumoto.nagano.jp/site/userguide/58387.html) forbid reuse
-  without permission: ask 秘書広報室 (0263-34-3271).
+  without permission.
 - `garbageDictionary`: the city's 「ごみ処理辞典（ごみだす）」. The city's site forbids reuse
   without permission (`/site/userguide/58387.html`), except for the datasets its open-data
-  catalogue names, and the dictionary is not one of them: ask 環境業務課. The page links it.
-  Only the script exists, not the search on the page.
+  catalogue names, and the dictionary is not one of them. The page links it. Only the
+  script exists, not the search on the page.
 - `fireLiveData`: 松本広域消防局's incident feed, 119 call counts and yearly statistics. No
-  licence is published: ask the bureau (m-kouiki119.jp, 0263-25-0119). Both scripts are
-  ready, and no fire data is committed while the flag is off.
-- `measuredAir`: 環境省 そらまめくん. Preliminary values; the station is the prefecture's, so
-  ask 長野県. The script is ready.
-- `pollen`: Weathernews' Pollen Robo. Attribution required; confirm that a public site is
-  acceptable.
+  licence is published. Both scripts are ready, and no fire data is committed while the
+  flag is off.
+- `measuredAir`: 環境省 そらまめくん. Preliminary values; the station is the prefecture's, whose
+  agreement is needed. The script is ready.
+- `pollen`: Weathernews' Pollen Robo. Attribution required, and Weathernews' agreement.
 
 ## Set-up
 
@@ -91,28 +90,6 @@ replaces the whole set each April.
 
 Residents choose by 町会 as well as by district, because few know their district's name.
 The 467 names come from the same PDFs; `scripts/garbage-romaji.mjs` holds their readings.
-
-## Ideas for later
-
-- Live police reports (bears, suspicious persons, scams): the prefecture's map
-  (map.police.nagano.dsvc.jp) has fresh data, but the terms forbid republication: ask
-  生活安全企画課. The safety page links the map.
-- Duty doctors (休日当番医): matsu-med.or.jp has a clean daily rotation, but forbids
-  reproduction without written permission. The medical page links it.
-- "What leaves from my stop": `bus-times.json` has no stop order, so
-  `fetch-bus-data.mjs` would have to carry `stop_sequence` through.
-- Live bus positions (checked 2026-10-12): the city's バスロケーション map reads
-  `https://dashboard.wakoticket.net/information/<net>/latlon.csv` every 10 s, `<net>` being
-  `matsumotoshiei`, `alpicokotsu` or `matsumotoshicombus`. It is an internal feed without
-  a licence (the GTFS licence covers static data only): ask 交通ネットワーク課 (0263-34-3286).
-  It has no CORS headers, so it needs a small proxy, and some rows are years old: filter by
-  age.
-- Crime map: the police files name neighbourhoods without coordinates, so they would need
-  matching with 位置参照情報.
-- The 特別収集 dates (tyres, fire extinguishers, gas cylinders, car batteries) are printed on
-  the district calendars and nowhere else, outside the part the script reads.
-- No fire-station map: people dial 119 rather than travel to a station, and some 15 fires a
-  year are too few, and too close to sensationalism, to map.
 
 ## Photos
 
